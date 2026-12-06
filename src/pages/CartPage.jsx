@@ -17,18 +17,12 @@ export default function CartPage() {
   return (
     <div className="page-shell section-space">
       <Link to="/#products" className="text-link mb-6">
-        <ArrowLeft size={16} aria-hidden="true" />
-        Continue shopping
-      </Link>
+        <ArrowLeft size={16} aria-hidden="true" />Continue shopping</Link>
       {!user ? (
         <div className="panel mx-auto max-w-xl p-5 sm:p-8">
           <h1 className="section-title mb-5">Your shopping cart.</h1>
-          <SignInPrompt returnTo="/cart">
-            Sign in to access your personal cart and shop with your account.
-          </SignInPrompt>
-          <button type="button" disabled className="btn-primary mt-5 w-full">
-            Proceed to checkout
-          </button>
+          <SignInPrompt returnTo="/cart">Sign in to access your personal cart and shop with your account.</SignInPrompt>
+          <button type="button" disabled className="btn-primary mt-5 w-full">Proceed to checkout</button>
         </div>
       ) : !cart.length ? (
         <EmptyState />
@@ -49,7 +43,7 @@ export default function CartPage() {
                 >
                   <Link
                     to={`/product/${product.id}`}
-                    className="flex aspect-square items-center rounded-xl bg-canvas p-3"
+                    className="flex aspect-square items-center rounded-xl bg-canvas p-3 dark:bg-product-stage"
                   >
                     <img
                       src={product.image}
@@ -72,8 +66,7 @@ export default function CartPage() {
                       </Link>
                     </h2>
                     <p className="mt-1 text-xs text-muted">
-                      {formatPrice(product.price)} each
-                    </p>
+                      {formatPrice(product.price)}{" "}each</p>
                   </div>
                   <div className="col-span-2 flex flex-wrap items-center justify-between gap-3 sm:col-span-1 sm:col-start-2">
                     <div className="flex items-center gap-2">

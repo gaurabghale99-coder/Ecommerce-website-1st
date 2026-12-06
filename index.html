@@ -3,7 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="theme-color" content="#004b76" />
+    <meta id="theme-color" name="theme-color" content="#004b76" />
+    <script>
+      (() => {
+        let saved;
+        try { saved = localStorage.getItem("dos.theme"); } catch { /* Use system preference when storage is unavailable. */ }
+        document.documentElement.dataset.theme = saved === "light" || saved === "dark"
+          ? saved
+          : window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      })();
+    </script>
     <meta
       name="description"
       content="Explore laptops, graphics cards, monitors and everyday setup essentials at Digital Office System in Narayangarh, Nepal."

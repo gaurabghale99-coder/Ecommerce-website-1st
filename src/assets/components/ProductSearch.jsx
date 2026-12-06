@@ -111,9 +111,7 @@ export default function ProductSearch({ onSearch }) {
       }}
       className="product-search relative col-span-2 row-start-2 min-w-0 lg:col-span-1 lg:col-start-2 lg:row-start-1"
     >
-      <label htmlFor="product-search" className="sr-only">
-        Search products
-      </label>
+      <label htmlFor="product-search" className="sr-only">Search products</label>
       <Search
         size={19}
         className="pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-muted"
@@ -150,7 +148,7 @@ export default function ProductSearch({ onSearch }) {
         aria-label="Search products"
         className="absolute top-0.5 right-0.5 flex size-11 items-center justify-center rounded-md bg-surface text-secondary shadow-sm hover:bg-notice"
       >
-        <ArrowUpRight size={19} aria-hidden="true" />
+        <Search size={26} strokeWidth={1.6} aria-hidden="true" />
       </button>
       {showResults && (
         <div className="panel absolute top-full right-0 left-0 z-50 mt-2 overflow-hidden">

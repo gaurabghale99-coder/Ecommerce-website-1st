@@ -1,5 +1,5 @@
 import { useContext, useEffect, useRef, useState } from "react";
-import { Link, useNavigate, useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import {
   ArrowRight,
   ChevronRight,
@@ -8,19 +8,18 @@ import {
   ShoppingBag,
 } from "lucide-react";
 import { products } from "../../productContent";
-import { CartContext } from "../context/CartContext";
+import { PurchaseContext } from "../context/PurchaseContext";
 import { AuthContext } from "../context/AuthContext";
 import { categoryUrl, formatPrice } from "../utils/catalog";
 import QuantityControl from "../assets/components/QuantityControl";
 import ProductGrid from "../assets/components/ProductGrid";
 import EmptyState from "../assets/components/EmptyState";
-import SignInPrompt from "../assets/components/SignInPrompt";
+import LoadingImage from "../assets/components/LoadingImage";
 
 export default function ProductDetails() {
   const { id } = useParams();
-  const { addToCart } = useContext(CartContext);
+  const { requestPurchase } = useContext(PurchaseContext);
   const { user } = useContext(AuthContext);
-  const navigate = useNavigate();
   const [quantity, setQuantity] = useState(1);
   const [addedBy, setAddedBy] = useState(null);
   const added = Boolean(user && addedBy === user.id);
@@ -42,21 +41,18 @@ export default function ProductDetails() {
   );
   const images = product.images || [product.image];
   const add = () => {
-    if (!addToCart(product, quantity)) return;
+    if (!requestPurchase(product, quantity)) return;
     setAddedBy(user.id);
     window.clearTimeout(timer.current);
     timer.current = window.setTimeout(() => setAddedBy(null), 2000);
   };
   const buyNow = () => {
-    if (!addToCart(product, quantity)) return;
-    navigate("/checkout");
+    requestPurchase(product, quantity, "buy");
   };
   return (
     <div className="page-shell py-8 sm:py-12">
       <nav aria-label="Breadcrumb" className="breadcrumb">
-        <Link to="/#products" className="hover:text-secondary-hover">
-          Shop
-        </Link>
+        <Link to="/#products" className="hover:text-secondary-hover">Shop</Link>
         <ChevronRight size={13} aria-hidden="true" />
         <Link to={categoryUrl(product.category)} className="hover:text-secondary-hover">
           {product.category}
@@ -68,8 +64,8 @@ export default function ProductDetails() {
       </nav>
       <div className="grid items-start gap-8 lg:grid-cols-2 lg:gap-16">
         <div className="min-w-0">
-          <div className="panel flex aspect-square items-center justify-center p-8 sm:p-12">
-            <img
+          <div className="panel relative flex aspect-square items-center justify-center p-8 sm:p-12 dark:bg-product-stage">
+            <LoadingImage
               src={images[selectedImage]}
               alt={product.title}
               width="600"
@@ -112,8 +108,7 @@ export default function ProductDetails() {
               USD estimate checked {new Intl.DateTimeFormat("en-GB", {
                 day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Katmandu",
               }).format(new Date(product.source.checkedAt))}.
-              {" "}Final price and availability confirmed on WhatsApp.
-            </p>
+              {" "}Final price and availability confirmed on WhatsApp.</p>
           )}
           <div className="mt-8 border-y border-line py-6">
             <p className="field-label">Quantity</p>
@@ -124,7 +119,7 @@ export default function ProductDetails() {
               name={product.title}
             />
             <div className="mt-5 grid gap-3 sm:grid-cols-2">
-              <button type="button" onClick={add} disabled={!user} className="btn-primary">
+              <button type="button" onClick={add} className="btn-primary">
                 {user && added ? (
                   <Check size={18} aria-hidden="true" />
                 ) : (
@@ -134,22 +129,14 @@ export default function ProductDetails() {
                   {user && added ? `Added ${quantity} to cart` : "Add to cart"}
                 </span>
               </button>
-              <button type="button" onClick={buyNow} disabled={!user} className="btn-secondary border-brand text-brand hover:border-brand-hover hover:bg-selection active:bg-selection">
-                Buy now
-                <ArrowRight size={16} aria-hidden="true" />
+              <button type="button" onClick={buyNow} className="btn-secondary border-brand text-brand-ink hover:border-brand-hover hover:bg-selection active:bg-selection">Buy now<ArrowRight size={16} aria-hidden="true" />
               </button>
             </div>
-            {!user && <div className="mt-4"><SignInPrompt /></div>}
           </div>
           <p className="mt-5 flex items-center gap-3 text-sm text-muted">
-            <Package size={19} strokeWidth={1.5} aria-hidden="true" />
-            $10 flat-rate shipping per order
-          </p>
-          <p className="mt-3 text-sm text-muted">
-            Need help choosing?{" "}
-            <Link to="/#contact" className="text-link">
-              Talk to us
-              <ArrowRight size={14} aria-hidden="true" />
+            <Package size={19} strokeWidth={1.5} aria-hidden="true" />$10 flat-rate shipping per order</p>
+          <p className="mt-3 text-sm text-muted">Need help choosing?{" "}
+            <Link to="/#contact" className="text-link">Talk to us<ArrowRight size={14} aria-hidden="true" />
             </Link>
           </p>
         </div>
@@ -171,9 +158,8 @@ export default function ProductDetails() {
               target="_blank"
               rel="noopener noreferrer"
               className="text-link mt-3"
-            >
-              Product reference: {product.source.name}
-              <span className="sr-only"> (opens in a new tab)</span>
+            >Product reference:{" "}{product.source.name}
+              <span className="sr-only">{" "}(opens in a new tab)</span>
             </a>
           )}
         </section>

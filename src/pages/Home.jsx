@@ -69,36 +69,22 @@ export default function Home() {
         <div className="page-shell grid items-center gap-6 pt-8 pb-8 sm:gap-8 sm:pt-12 sm:pb-10 md:min-h-[480px] md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] md:gap-6 md:py-10 lg:min-h-[560px] lg:gap-0 lg:py-12">
           <div className="relative z-10 max-w-xl">
             <p className="eyebrow flex items-center gap-3">
-              <span className="h-px w-8 bg-secondary" />
-              Made for your next move
-            </p>
-            <h1 className="mt-4 text-[clamp(2rem,8.8vw,2.75rem)] leading-[1.08] font-extrabold tracking-[-0.05em] sm:mt-6 sm:text-[clamp(2.75rem,5vw,4.5rem)] md:text-[clamp(2.25rem,4.5vw,4.5rem)]">
-              Better tech.
-              <br />
+              <span className="h-px w-8 bg-secondary" />Made for your next move</p>
+            <h1 className="mt-4 text-[clamp(2rem,8.8vw,2.75rem)] leading-[1.08] font-extrabold tracking-[-0.05em] sm:mt-6 sm:text-[clamp(2.75rem,5vw,4.5rem)] md:text-[clamp(2.25rem,4.5vw,4.5rem)]">Better tech.<br />
               <span className="text-secondary">Bigger possibilities.</span>
             </h1>
-            <p className="mt-4 max-w-sm text-sm leading-7 text-body sm:mt-6 sm:text-base">
-              For the work you do. The games you love.
-              <br className="hidden sm:block" /> And everything you want to
-              create next.
-            </p>
+            <p className="mt-4 max-w-sm text-sm leading-7 text-body sm:mt-6 sm:text-base">For the work you do. The games you love.<br className="hidden sm:block" />{" "}And everything you want to create next.</p>
             <div className="mt-6 flex flex-wrap items-center gap-3 sm:mt-8 sm:gap-6">
               <Link
                 to="/#products"
                 onClick={() => setSearchTerm("")}
                 className="btn-primary"
-              >
-                Shop now
-                <ArrowRight size={17} aria-hidden="true" />
+              >Shop now<ArrowRight size={17} aria-hidden="true" />
               </Link>
-              <Link to={categoryUrl("Laptops")} className="text-link text-ink">
-                Explore laptops
-                <ArrowUpRight size={16} aria-hidden="true" />
+              <Link to={categoryUrl("Laptops")} className="text-link text-ink">Explore laptops<ArrowUpRight size={16} aria-hidden="true" />
               </Link>
             </div>
-            <p className="mt-6 text-xs text-body sm:mt-8">
-              Laptops. Components. A better everyday setup.
-            </p>
+            <p className="mt-6 text-xs text-body sm:mt-8">Laptops. Components. A better everyday setup.</p>
           </div>
           <div className="relative mx-auto flex aspect-[1.25] w-full max-w-xl items-center justify-center md:aspect-square">
             <div
@@ -109,9 +95,7 @@ export default function Home() {
               className="hero-orbit absolute size-[72%] bg-surface/35"
               aria-hidden="true"
             />
-            <span className="absolute top-[4%] right-[9%] z-20 rounded-full border border-surface bg-surface/80 px-4 py-2 text-[10px] font-semibold tracking-widest text-body uppercase">
-              The gaming collection
-            </span>
+            <span className="absolute top-[4%] right-[9%] z-20 rounded-full border border-surface bg-surface/80 px-4 py-2 text-[10px] font-semibold tracking-widest text-body uppercase">The gaming collection</span>
             <Link
               to={`/product/${heroProduct.id}`}
               aria-label={`Explore ${heroProduct.title}`}
@@ -131,9 +115,7 @@ export default function Home() {
               className="absolute right-0 bottom-0 left-0 z-20 mx-auto flex max-w-[360px] items-center justify-between gap-4 rounded-xl border border-surface bg-surface/95 px-5 py-4 shadow-card sm:bottom-3"
             >
               <span className="min-w-0 flex-1">
-                <span className="block text-[9px] font-semibold tracking-widest text-muted uppercase">
-                  In the spotlight
-                </span>
+                <span className="block text-[9px] font-semibold tracking-widest text-muted uppercase">In the spotlight</span>
                 <span className="mt-1 line-clamp-2 text-sm font-bold">
                   {heroProduct.title}
                 </span>
@@ -199,13 +181,9 @@ export default function Home() {
         <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
           <div>
             <p className="eyebrow mb-3">Find your focus</p>
-            <h2 id="category-heading" className="section-title">
-              A place for every upgrade.
-            </h2>
+            <h2 id="category-heading" className="section-title">A place for every upgrade.</h2>
           </div>
-          <Link to="/#products" className="text-link">
-            Shop all categories
-            <ArrowRight size={15} aria-hidden="true" />
+          <Link to="/#products" className="text-link">Shop all categories<ArrowRight size={15} aria-hidden="true" />
           </Link>
         </div>
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5 lg:gap-4">
@@ -215,7 +193,7 @@ export default function Home() {
               to={categoryUrl(category)}
               className={`group flex min-w-0 flex-col rounded-card border bg-surface p-4 transition duration-200 hover:border-secondary hover:shadow-card sm:p-5 ${selectedCategory === category ? "border-brand ring-1 ring-brand" : "border-line"}`}
             >
-              <div className="flex h-24 items-center justify-center p-2">
+              <div className="flex h-24 items-center justify-center rounded-lg p-2 dark:bg-product-stage">
                 <img
                   src={categoryImages[index].image}
                   alt=""
@@ -239,11 +217,6 @@ export default function Home() {
                     products
                   </p>
                 </div>
-                <ArrowUpRight
-                  size={16}
-                  className="shrink-0 text-muted group-hover:text-secondary-hover"
-                  aria-hidden="true"
-                />
               </div>
             </Link>
           ))}
@@ -310,9 +283,7 @@ export default function Home() {
               className="text-muted"
               aria-hidden="true"
             />
-            <label htmlFor="product-sort" className="sr-only">
-              Sort products
-            </label>
+            <label htmlFor="product-sort" className="sr-only">Sort products</label>
             <select
               id="product-sort"
               value={sort}
@@ -337,9 +308,7 @@ export default function Home() {
               type="button"
               onClick={clearFilters}
               className="flex min-h-11 items-center gap-1 rounded-lg px-2 font-medium text-secondary hover:bg-notice"
-            >
-              Clear filters
-              <X size={14} aria-hidden="true" />
+            >Clear filters<X size={14} aria-hidden="true" />
             </button>
           </div>
         )}
@@ -387,7 +356,7 @@ export default function Home() {
         className="page-shell pb-12 sm:pb-16"
         aria-labelledby="setup-heading"
       >
-        <div className="relative grid overflow-hidden rounded-2xl bg-secondary md:grid-cols-2">
+        <div className="relative grid overflow-hidden rounded-2xl bg-brand-blue md:grid-cols-2">
           <div className="relative z-10 p-8 sm:p-12">
             <p className="eyebrow text-dark-muted">
               Small details. Big difference.
@@ -409,7 +378,7 @@ export default function Home() {
               <ArrowRight size={16} aria-hidden="true" />
             </Link>
           </div>
-          <div className="relative flex min-h-52 items-center justify-center bg-secondary-hover/50 p-6 md:p-10">
+          <div className="relative flex min-h-52 items-center justify-center bg-brand-blue-hover/50 p-6 md:p-10">
             <span className="absolute top-6 right-6 text-[10px] font-medium tracking-widest text-dark-subtle uppercase">
               The desk edit / 01
             </span>
@@ -435,14 +404,9 @@ export default function Home() {
         <div className="page-shell grid gap-8 py-12 md:grid-cols-[1fr_1.5fr] sm:py-16">
           <div>
             <p className="eyebrow mb-3">A little clarity</p>
-            <h2 id="faq-heading" className="section-title">
-              Before you upgrade.
-            </h2>
-            <p className="mt-4 text-sm text-muted">
-              Have another question?{" "}
-              <Link to="/#contact" className="text-link">
-                Get in touch
-                <ArrowUpRight size={14} aria-hidden="true" />
+            <h2 id="faq-heading" className="section-title">Before you upgrade.</h2>
+            <p className="mt-4 text-sm text-muted">Have another question?{" "}
+              <Link to="/#contact" className="text-link">Get in touch<ArrowUpRight size={14} aria-hidden="true" />
               </Link>
             </p>
           </div>

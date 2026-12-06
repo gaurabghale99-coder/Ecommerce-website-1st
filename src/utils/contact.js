@@ -1,6 +1,6 @@
 import { formatPrice } from "./catalog";
 
-export const whatsappNumber = "9779840350822";
+export const whatsappNumber = "9779840350818";
 
 export const whatsappUrl = (message = "") =>
   `https://wa.me/${whatsappNumber}${message ? `?text=${encodeURIComponent(message)}` : ""}`;

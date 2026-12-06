@@ -7,16 +7,12 @@ import Brand from "./Brand";
 
 export default function Footer() {
   return (
-    <footer className="bg-secondary text-dark-muted">
+    <footer className="bg-brand-blue text-dark-muted">
       <div className="page-shell">
         <div className="grid gap-6 border-b border-surface/10 py-10 md:grid-cols-2 md:items-center md:gap-12">
           <div>
-            <h2 className="text-xl font-semibold text-inverse">
-              Keep your setup one step ahead.
-            </h2>
-            <p className="mt-2 text-sm text-dark-subtle">
-              Ask about new arrivals, availability, and the right tech for you.
-            </p>
+            <h2 className="text-xl font-semibold text-inverse">Keep your setup one step ahead.</h2>
+            <p className="mt-2 text-sm text-dark-subtle">Ask about new arrivals, availability, and the right tech for you.</p>
           </div>
           <div>
             <a
@@ -25,18 +21,13 @@ export default function Footer() {
               rel="noopener noreferrer"
               className="inline-flex min-h-12 items-center justify-center gap-3 rounded-control bg-surface px-5 py-3 text-sm font-semibold text-secondary hover:bg-surface-hover"
             >
-              <FaWhatsapp size={23} className="text-whatsapp" aria-hidden="true" />
-              Chat with us on WhatsApp
-            </a>
+              <FaWhatsapp size={23} className="text-whatsapp" aria-hidden="true" />Chat with us on WhatsApp</a>
           </div>
         </div>
         <div className="grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-[1.3fr_0.7fr_0.8fr_1.2fr]">
           <div>
             <Brand />
-            <p className="mt-5 max-w-xs text-sm leading-7 text-dark-subtle">
-              A better day starts with the right tech. Find your next upgrade at
-              Digital Office System.
-            </p>
+            <p className="mt-5 max-w-xs text-sm leading-7 text-dark-subtle">A better day starts with the right tech. Find your next upgrade at Digital Office System.</p>
             <div className="mt-5 flex items-center gap-3">
               <a
                 href="https://www.facebook.com/santoshjanakbhusal"
@@ -52,7 +43,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex size-11 items-center justify-center rounded-lg bg-surface text-whatsapp hover:bg-surface-hover"
-                aria-label="Chat with Digital Office System on WhatsApp at +977 9840350822 (opens in a new tab)"
+                aria-label="Chat with Digital Office System on WhatsApp at +977 9840350818 (opens in a new tab)"
               >
                 <FaWhatsapp size={23} aria-hidden="true" />
               </a>
@@ -65,48 +56,36 @@ export default function Footer() {
                 <Link
                   to="/"
                   className="inline-flex min-h-9 items-center hover:text-inverse"
-                >
-                  Home
-                </Link>
+                >Home</Link>
               </li>
               <li>
                 <Link
                   to="/#products"
                   className="inline-flex min-h-9 items-center hover:text-inverse"
-                >
-                  All products
-                </Link>
+                >All products</Link>
               </li>
               <li>
                 <Link
                   to="/#faqs"
                   className="inline-flex min-h-9 items-center hover:text-inverse"
-                >
-                  FAQs
-                </Link>
+                >FAQs</Link>
               </li>
               <li>
                 <Link
                   to="/myaccount"
                   className="inline-flex min-h-9 items-center hover:text-inverse"
-                >
-                  My account
-                </Link>
+                >My account</Link>
               </li>
               <li>
                 <Link
                   to="/cart"
                   className="inline-flex min-h-9 items-center hover:text-inverse"
-                >
-                  Shopping cart
-                </Link>
+                >Shopping cart</Link>
               </li>
             </ul>
           </div>
           <div>
-            <h2 className="mb-4 text-sm font-semibold text-inverse">
-              Shop by category
-            </h2>
+            <h2 className="mb-4 text-sm font-semibold text-inverse">Shop by category</h2>
             <ul className="space-y-1 text-sm">
               {categories.map((category) => (
                 <li key={category}>
@@ -121,9 +100,7 @@ export default function Footer() {
             </ul>
           </div>
           <div id="contact">
-            <h2 className="mb-5 text-sm font-semibold text-inverse">
-              Let's talk tech
-            </h2>
+            <h2 className="mb-5 text-sm font-semibold text-inverse">Let's talk tech</h2>
             <address className="space-y-4 text-sm leading-7 not-italic">
               <a
                 href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Digital Office System, Saheedchowk, Narayangarh, Bharatpur, Nepal")}`}
@@ -137,11 +114,7 @@ export default function Footer() {
                   className="mt-1 shrink-0"
                   aria-hidden="true"
                 />
-                <span>
-                  Saheedchowk, Narayangarh,
-                  <br />
-                  Bharatpur, Nepal
-                </span>
+                <span>Saheedchowk, Narayangarh,<br />Bharatpur, Nepal</span>
               </a>
               <div className="flex items-start gap-3">
                 <Phone
@@ -169,9 +142,7 @@ export default function Footer() {
         </div>
         <div className="flex flex-col justify-between gap-3 border-t border-surface/10 py-6 text-[11px] text-dark-subtle sm:flex-row">
           <p>
-            © {new Date().getFullYear()} Digital Office System. All rights
-            reserved.
-          </p>
+            © {new Date().getFullYear()}{" "}Digital Office System. All rights reserved.</p>
           <p>Built around your next possibility.</p>
         </div>
       </div>

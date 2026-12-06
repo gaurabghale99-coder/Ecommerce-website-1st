@@ -1,6 +1,8 @@
 ﻿@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700;750;800&display=swap");
 @import "tailwindcss";
 
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   /* 60% neutral surfaces; 30% DOS blue structure; 10% DOS red actions. */
@@ -11,6 +13,10 @@
   --color-surface-hover: #eaf3f8;
   --color-secondary: #004b76;
   --color-secondary-hover: #003b60;
+  --color-brand-blue: #004b76;
+  --color-brand-blue-hover: #003b60;
+  --color-logo: #ffffff;
+  --color-product-stage: #f1f4f8;
   --color-ink: #1e293b;
   --color-body: #1e293b;
   --color-muted: #64748b;
@@ -18,6 +24,7 @@
   --color-control: #64748b;
   --color-control-hover: var(--color-secondary);
   --color-brand: #b52b25;
+  --color-brand-ink: #b52b25;
   --color-brand-hover: #92221d;
   --color-brand-active: #7a1c18;
   --color-whatsapp: #25d366;
@@ -52,6 +59,41 @@
     0 4px 6px -4px color-mix(in srgb, var(--color-ink) 10%, transparent);
   --drop-shadow-2xl: 0 25px 25px
     color-mix(in srgb, var(--color-ink) 15%, transparent);
+}
+
+:root {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-canvas: #0c121c;
+  --color-surface: #141e2c;
+  --color-hero: #132a3d;
+  --color-surface-soft: #1c2939;
+  --color-surface-hover: #24384b;
+  --color-secondary: #91cef5;
+  --color-secondary-hover: #bee5ff;
+  --color-ink: #e6edf5;
+  --color-body: #e6edf5;
+  --color-muted: #a1afc1;
+  --color-line: #304054;
+  --color-control: #788ba3;
+  --color-brand-ink: #ff9b94;
+  --color-selection: #432526;
+  --color-notice: #142f44;
+  --color-notice-ink: #91cef5;
+  --color-notice-line: #345a78;
+  --color-error: #ffaba1;
+  --color-error-soft: #3d2228;
+  --color-success: #86efac;
+  --color-success-soft: #15382a;
+  --color-disabled: #263447;
+  --color-disabled-ink: #a2afc2;
+  --shadow-card: 0 4px 24px -12px rgb(0 0 0 / 45%);
+  --shadow-lift: 0 12px 32px -16px rgb(0 0 0 / 65%);
+  --shadow-sm: 0 1px 3px rgb(0 0 0 / 30%);
+  --shadow-lg: 0 10px 24px -6px rgb(0 0 0 / 55%);
 }
 
 @layer base {
@@ -163,6 +205,30 @@
 .store-header {
   padding-top: env(safe-area-inset-top);
 }
+.purchase-auth-dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  right: auto;
+  bottom: auto;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  width: min(480px, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--color-line);
+  border-top: 4px solid var(--color-secondary);
+  border-radius: var(--radius-card);
+  padding: 0;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  box-shadow: var(--shadow-lg);
+}
+.purchase-auth-dialog::backdrop {
+  background: color-mix(in srgb, var(--color-brand-blue) 45%, transparent);
+  backdrop-filter: blur(3px);
+}
 .mobile-navigation {
   max-height: calc(100dvh - var(--store-header-height, 10rem));
   padding-bottom: max(1rem, env(safe-area-inset-bottom));
@@ -265,7 +331,7 @@
 }
 
 /* Keep focus visible against DOS blue panels without recoloring the logo. */
-.bg-secondary :focus-visible {
+.bg-brand-blue :focus-visible {
   --color-focus: var(--color-inverse);
   outline-color: var(--color-inverse);
 }

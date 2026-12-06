@@ -2,10 +2,11 @@ import { useContext, useRef, useState } from "react";
 import { Link, Navigate, useLocation } from "react-router-dom";
 import { ArrowRight, Eye, EyeOff } from "lucide-react";
 import FormField from "./FormField";
+import Spinner from "./Spinner";
 import { AuthContext } from "../../context/AuthContext";
 import { authDestination } from "../../utils/authNavigation";
 
-export default function AuthForm({ register = false }) {
+export default function AuthForm({ register = false, modal = false, onSwitchMode }) {
   const {
     user, register: registerAccount, login, storageError,
   } = useContext(AuthContext);
@@ -20,7 +21,7 @@ export default function AuthForm({ register = false }) {
     event.preventDefault();
     if (submitting.current) return;
     setMessage("");
-    const form = event.currentTarget;
+    const form = event.currentTarget
     if (register) {
       form.elements.fullName.value = form.elements.fullName.value.trim();
     }
@@ -63,13 +64,13 @@ export default function AuthForm({ register = false }) {
     if (errors[event.target.name])
       setErrors((current) => ({ ...current, [event.target.name]: undefined }));
   };
-  if (user) return <Navigate to={returnTo} replace />;
+  if (user) return modal ? null : <Navigate to={returnTo} replace />;
   return (
-    <div className="page-shell section-space">
-      <div className="panel mx-auto grid max-w-4xl overflow-hidden md:grid-cols-[0.9fr_1.1fr]">
-        <div className="relative hidden flex-col justify-between bg-secondary p-10 text-inverse md:flex">
+    <div className={modal ? "" : "page-shell section-space"}>
+      <div className={modal ? "" : "panel mx-auto grid max-w-4xl overflow-hidden md:grid-cols-[0.9fr_1.1fr]"}>
+        <div className={modal ? "hidden" : "relative hidden flex-col justify-between bg-brand-blue p-10 text-inverse md:flex"}>
           <div>
-            <span className="inline-flex h-12 items-center justify-center rounded-xl bg-surface px-3">
+            <span className="inline-flex h-12 items-center justify-center rounded-xl bg-logo px-3">
               <img
                 src="/imgs/brand/dos-logo.png"
                 alt="Digital Office System (DOS)"
@@ -81,39 +82,34 @@ export default function AuthForm({ register = false }) {
             <p className="mt-12 text-xs font-semibold tracking-widest text-dark-muted uppercase">
               Digital Office System
             </p>
-            <h2 className="mt-5 text-4xl leading-tight font-bold tracking-tight text-inverse">
-              Your next
-              <br />
-              possibility
-              <br />
-              starts here.
-            </h2>
-            <p className="mt-5 text-sm leading-7 text-dark-muted">
-              The right technology for your work, your ideas, and everything in
-              between.
-            </p>
+            <h2 className="mt-5 text-4xl leading-tight font-bold tracking-tight text-inverse">Your next<br />possibility<br />starts here.</h2>
+            <p className="mt-5 text-sm leading-7 text-dark-muted">The right technology for your work, your ideas, and everything in between.</p>
           </div>
           <Link
             to="/#products"
             className="mt-12 inline-flex min-h-11 items-center gap-3 text-sm font-medium text-dark-muted hover:text-inverse"
-          >
-            Explore the collection
-            <ArrowRight size={16} aria-hidden="true" />
+          >Explore the collection<ArrowRight size={16} aria-hidden="true" />
           </Link>
         </div>
-        <div className="p-6 sm:p-10">
+        <div className={modal ? "" : "p-6 sm:p-10"}>
           <p className="eyebrow mb-3">
             {register ? "Make yourself at home" : "Good to see you"}
           </p>
-          <h1 className="text-3xl font-bold tracking-tight">
-            {register ? "Create an account." : "Welcome back."}
-          </h1>
+          {modal ? (
+            <h2 id="purchase-auth-title" className="text-2xl font-bold tracking-tight">
+              {register ? "Create your DOS account" : "Sign in to continue"}
+            </h2>
+          ) : (
+            <h1 className="text-3xl font-bold tracking-tight">
+              {register ? "Create an account." : "Welcome back."}
+            </h1>
+          )}
           <p className="mt-3 text-sm leading-6 text-muted">
             {register
               ? "A simpler start to your next upgrade."
               : "Sign in to your Digital Office System account."}
           </p>
-          {state?.returnTo && returnTo !== "/myaccount" && (
+          {!modal && state?.returnTo && returnTo !== "/myaccount" && (
             <p className="mt-4 rounded-lg border border-notice-line bg-notice p-3 text-sm leading-6 text-notice-ink">
               {returnTo.startsWith("/checkout")
                 ? "Sign in or create an account to continue to checkout."
@@ -135,6 +131,7 @@ export default function AuthForm({ register = false }) {
                 required
                 disabled={pending}
                 maxLength={100}
+                autoFocus={modal}
                 error={errors.fullName}
               />
             )}
@@ -146,13 +143,12 @@ export default function AuthForm({ register = false }) {
               placeholder="you@example.com"
               required
               maxLength={254}
+              autoFocus={modal && !register}
               disabled={pending}
               error={errors.email}
             />
             <div>
-              <label htmlFor="password" className="field-label">
-                Password
-              </label>
+              <label htmlFor="password" className="field-label">Password</label>
               <div className="relative">
                 <input
                   id="password"
@@ -193,9 +189,7 @@ export default function AuthForm({ register = false }) {
                 </p>
               ) : (
                 register && (
-                  <p id="password-hint" className="mt-2 text-xs text-muted">
-                    Use at least 8 characters.
-                  </p>
+                  <p id="password-hint" className="mt-2 text-xs text-muted">Use at least 8 characters.</p>
                 )
               )}
             </div>
@@ -213,19 +207,21 @@ export default function AuthForm({ register = false }) {
             )}
             {Object.keys(errors).length > 0 &&
               Object.values(errors).some(Boolean) && (
-                <p role="alert" className="text-xs text-error">
-                  Please check the highlighted fields.
-                </p>
+                <p role="alert" className="text-xs text-error">Please check the highlighted fields.</p>
               )}
             <button
               type="submit"
               disabled={pending}
+              aria-busy={pending}
               className="btn-primary w-full disabled:cursor-wait disabled:opacity-70"
             >
-              {pending
-                ? register ? "Creating account…" : "Signing in…"
-                : register ? "Create account" : "Sign in"}
-              <ArrowRight size={16} aria-hidden="true" />
+              {pending && <Spinner size={18} />}
+              <span aria-live="polite">
+                {pending
+                  ? register ? "Creating account…" : "Signing in…"
+                  : register ? "Create account" : "Sign in"}
+              </span>
+              {!pending && <ArrowRight size={16} aria-hidden="true" />}
             </button>
             {(message || storageError) && (
               <p
@@ -238,13 +234,24 @@ export default function AuthForm({ register = false }) {
           </form>
           <p className="mt-6 text-center text-xs text-muted">
             {register ? "Already have an account?" : "New to Digital Office?"}{" "}
-            <Link
-              to={register ? "/signin" : "/signup"}
-              state={{ returnTo }}
-              className="inline-flex min-h-11 items-center font-semibold text-body hover:text-secondary-hover"
-            >
-              {register ? "Sign in" : "Create an account"}
-            </Link>
+            {modal ? (
+              <button
+                type="button"
+                onClick={onSwitchMode}
+                disabled={pending}
+                className="inline-flex min-h-11 items-center font-semibold text-secondary hover:text-secondary-hover disabled:opacity-70"
+              >
+                {register ? "Sign in" : "Create an account"}
+              </button>
+            ) : (
+              <Link
+                to={register ? "/signin" : "/signup"}
+                state={{ returnTo }}
+                className="inline-flex min-h-11 items-center font-semibold text-body hover:text-secondary-hover"
+              >
+                {register ? "Sign in" : "Create an account"}
+              </Link>
+            )}
           </p>
         </div>
       </div>

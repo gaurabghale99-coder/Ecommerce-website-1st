@@ -15,6 +15,7 @@ import MyAccount from "./pages/MyAccount";
 import SignUp from "./pages/SignUp";
 import Checkout from "./pages/Checkout";
 import OrderSuccess from "./pages/OrderSuccess";
+import PurchaseAuthProvider from "./assets/components/PurchaseAuthProvider";
 
 function RouteEffects() {
   const { hash, pathname, search, key } = useLocation();
@@ -58,13 +59,12 @@ export default function App() {
       <SearchProvider>
         <CartProvider>
           <BrowserRouter>
+            <PurchaseAuthProvider>
             <RouteEffects />
             <a
               href="#main-content"
-              className="sr-only fixed top-2 left-2 z-50 rounded-lg bg-secondary p-4 text-inverse focus:not-sr-only"
-            >
-              Skip to content
-            </a>
+              className="sr-only fixed top-2 left-2 z-50 rounded-lg bg-brand-blue p-4 text-inverse focus:not-sr-only"
+            >Skip to content</a>
             <Navbar />
             <main id="main-content" tabIndex={-1} className="min-h-[55vh]">
               <Routes>
@@ -111,6 +111,7 @@ export default function App() {
               </Routes>
             </main>
             <Footer />
+            </PurchaseAuthProvider>
           </BrowserRouter>
         </CartProvider>
       </SearchProvider>

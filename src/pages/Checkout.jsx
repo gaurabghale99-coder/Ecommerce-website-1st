@@ -63,9 +63,7 @@ export default function Checkout() {
   return (
     <div className="page-shell section-space">
       <Link to="/cart" className="text-link mb-6">
-        <ArrowLeft size={16} aria-hidden="true" />
-        Back to cart
-      </Link>
+        <ArrowLeft size={16} aria-hidden="true" />Back to cart</Link>
       {!cart.length ? (
         <EmptyState
           title="Nothing to check out just yet."
@@ -76,18 +74,13 @@ export default function Checkout() {
           <div className="mb-8">
             <p className="eyebrow mb-3">The final details</p>
             <h1 className="section-title">Checkout.</h1>
-            <p className="mt-3 text-sm text-muted">
-              Review your items and add your delivery details.
-              <span className="mt-2 block break-all">Signed in as {user.email}</span>
+            <p className="mt-3 text-sm text-muted">Review your items and add your delivery details.<span className="mt-2 block break-all">Signed in as{" "}{user.email}</span>
             </p>
           </div>
           <div className="mb-8 flex items-start gap-3 rounded-xl border border-notice-line bg-notice p-4 text-sm leading-6 text-notice-ink">
             <Info size={20} className="mt-0.5 shrink-0" aria-hidden="true" />
             <p>
-              <strong>Order with us on WhatsApp.</strong> Review your request,
-              then send it to our team on WhatsApp. We will confirm availability,
-              delivery, and payment details with you.
-            </p>
+              <strong>Order with us on WhatsApp.</strong>{" "}Review your request, then send it to our team on WhatsApp. We will confirm availability, delivery, and payment details with you.</p>
           </div>
           <div className="grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_360px]">
             <div className="space-y-6">
@@ -99,12 +92,8 @@ export default function Checkout() {
                   id="delivery-heading"
                   className="flex items-center gap-3 text-lg font-bold"
                 >
-                  <MapPin size={21} className="text-secondary" aria-hidden="true" />
-                  Delivery details
-                </h2>
-                <p className="mt-2 text-xs text-muted">
-                  Fields marked * are required to prepare your order request.
-                </p>
+                  <MapPin size={21} className="text-secondary" aria-hidden="true" />Delivery details</h2>
+                <p className="mt-2 text-xs text-muted">Fields marked * are required to prepare your order request.</p>
                 <form
                   id="checkout-form"
                   onSubmit={handlePlaceOrder}
@@ -180,9 +169,7 @@ export default function Checkout() {
                     <p
                       role="alert"
                       className="text-sm text-error sm:col-span-2"
-                    >
-                      Please check the highlighted fields before continuing.
-                    </p>
+                    >Please check the highlighted fields before continuing.</p>
                   )}
                 </form>
               </section>
@@ -199,12 +186,8 @@ export default function Checkout() {
                       size={21}
                       className="text-secondary"
                       aria-hidden="true"
-                    />
-                    Your items
-                  </h2>
-                  <Link to="/cart" className="text-link">
-                    Edit cart
-                  </Link>
+                    />Your items</h2>
+                  <Link to="/cart" className="text-link">Edit cart</Link>
                 </div>
                 <div className="divide-y divide-line">
                   {cart.map((item) => (
@@ -217,7 +200,7 @@ export default function Checkout() {
                         alt=""
                         width="64"
                         height="64"
-                        className="row-span-2 size-12 rounded-lg bg-canvas object-contain p-2 mix-blend-multiply sm:row-span-1 sm:size-16"
+                        className="row-span-2 size-12 rounded-lg bg-canvas object-contain p-2 mix-blend-multiply sm:row-span-1 sm:size-16 dark:bg-product-stage dark:mix-blend-normal"
                       />
                       <div className="min-w-0 flex-1">
                         <Link
@@ -226,8 +209,7 @@ export default function Checkout() {
                         >
                           {item.title}
                         </Link>
-                        <p className="mt-1 text-xs text-muted">
-                          Quantity: {item.quantity}
+                        <p className="mt-1 text-xs text-muted">Quantity:{" "}{item.quantity}
                         </p>
                       </div>
                       <p className="col-start-2 text-sm font-semibold tabular-nums sm:col-start-3">
@@ -243,13 +225,9 @@ export default function Checkout() {
                 type="submit"
                 form="checkout-form"
                 className="btn-primary mt-6 w-full"
-              >
-                Review order request
-                <ArrowRight size={16} aria-hidden="true" />
+              >Review order request<ArrowRight size={16} aria-hidden="true" />
               </button>
-              <p className="mt-3 text-center text-xs leading-5 text-muted">
-                Your order details will be prepared for WhatsApp.
-              </p>
+              <p className="mt-3 text-center text-xs leading-5 text-muted">Your order details will be prepared for WhatsApp.</p>
             </OrderSummary>
           </div>
         </>

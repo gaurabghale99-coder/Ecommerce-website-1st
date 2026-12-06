@@ -13,7 +13,7 @@ This project uses React and Vite. Its account feature runs in the browser with R
 7. Sign in with the saved email and password. Email matching ignores capitalization and surrounding spaces; passwords are case-sensitive and spaces are preserved.
 8. Try a duplicate email, an incorrect password, or mismatched passwords to demonstrate validation.
 
-The navigation supports account actions on desktop, iPhone SE, and iPad mini layouts. Signing out also updates other open tabs for the same site. Guests visiting `/myaccount`, `/checkout`, or `/order-success` are redirected to `/signin`. A guest can browse the catalog, but Add to cart, Buy now, and Proceed to checkout are disabled until they sign in.
+The navigation supports account actions on desktop, iPhone SE, and iPad mini layouts. Signing out also updates other open tabs for the same site. Guests visiting `/myaccount`, `/checkout`, or `/order-success` are redirected to `/signin`. A guest can browse the catalog. Clicking Add to cart or Buy now opens a DOS-themed popup with the existing email/password login and an option to create an account. After successful authentication, the selected product and quantity are added once; Buy now continues to checkout. Closing the popup cancels the pending purchase. Proceed to checkout remains disabled for guests.
 
 Product and cart pages show sign-in and registration links. After authentication, the user returns to the product, cart, or checkout page they came from. Switching between registration and login preserves this destination. Only recognized internal shopping and account routes are accepted as return destinations; other values fall back to `/myaccount`. Opening login or registration normally while already signed in opens My Account.
 
@@ -27,7 +27,8 @@ Each account has a separate cart in React state. Signing out hides it immediatel
 | `src/context/AuthContext.jsx` | Provide the current user and registration, login, and logout actions to React components. Restore the session and synchronize storage changes from other tabs. |
 | `src/assets/components/AuthForm.jsx` | Collect input, show validation and storage errors, and prevent duplicate submissions while processing. |
 | `src/assets/components/RequireAuth.jsx` | Redirect guests away from account, checkout, and order request pages, preserving a safe return destination. |
-| `src/assets/components/SignInPrompt.jsx` | Explain why shopping actions are disabled and link to sign-in or registration. |
+| `src/assets/components/SignInPrompt.jsx` | Explain account requirements on the cart and link to sign-in or registration. |
+| `src/assets/components/PurchaseAuthProvider.jsx` | Open the shopping login popup, preserve the selected product and quantity, and complete the action after authentication. |
 | `src/utils/authNavigation.js` | Validate the internal destination used after login or registration. |
 | `src/context/CartContext.jsx` | Allow cart changes only for signed-in users and keep each account's cart separate in memory. |
 | `src/pages/MyAccount.jsx` | Display the signed-in user's profile and sign-out action. |

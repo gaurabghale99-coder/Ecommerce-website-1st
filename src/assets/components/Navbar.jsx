@@ -4,7 +4,7 @@ import {
   ArrowUpRight,
   ChevronDown,
   Menu,
-  ShoppingBag,
+  ShoppingCart,
   UserRound,
   X,
 } from "lucide-react";
@@ -13,6 +13,7 @@ import { AuthContext } from "../../context/AuthContext";
 import { categories, categoryUrl } from "../../utils/catalog";
 import Brand from "./Brand";
 import ProductSearch from "./ProductSearch";
+import ThemeToggle from "./ThemeToggle";
 
 export default function Navbar() {
   const [open, setOpen] = useState(null);
@@ -74,9 +75,7 @@ export default function Navbar() {
             to="/myaccount"
             onClick={close}
             className="flex min-h-11 items-center rounded-lg px-3 text-sm hover:bg-surface-soft"
-          >
-            My account
-          </Link>
+          >My account</Link>
           <button
             type="button"
             onClick={() => {
@@ -84,9 +83,7 @@ export default function Navbar() {
               close();
             }}
             className="flex min-h-11 items-center rounded-lg px-3 text-left text-sm hover:bg-surface-soft"
-          >
-            Sign out
-          </button>
+          >Sign out</button>
         </>
       ) : (
         <>
@@ -94,16 +91,12 @@ export default function Navbar() {
             to="/signin"
             onClick={close}
             className="flex min-h-11 items-center rounded-lg px-3 text-sm hover:bg-surface-soft"
-          >
-            Sign in
-          </Link>
+          >Sign in</Link>
           <Link
             to="/signup"
             onClick={close}
             className="flex min-h-11 items-center rounded-lg px-3 text-sm hover:bg-surface-soft"
-          >
-            Create account
-          </Link>
+          >Create account</Link>
         </>
       )}
     </>
@@ -118,7 +111,7 @@ export default function Navbar() {
           ? "page"
           : undefined
       }
-      className={`flex min-h-12 items-center border-b-2 px-1 text-sm font-medium whitespace-nowrap hover:text-secondary-hover ${location.pathname === "/" && selectedCategory === category ? "border-brand text-brand" : "border-transparent text-secondary"}`}
+      className={`flex min-h-12 items-center border-b-2 px-1 text-sm font-medium whitespace-nowrap hover:text-secondary-hover ${location.pathname === "/" && selectedCategory === category ? "border-brand text-brand-ink" : "border-transparent text-secondary"}`}
     >
       {category === "Mouse" ? "Mice" : category}
     </Link>
@@ -129,14 +122,13 @@ export default function Navbar() {
       ref={headerRef}
       className="store-header sticky top-0 z-40 border-b border-line bg-surface"
     >
-      <div className="header-notice bg-secondary text-dark-muted">
+      <div className="header-notice bg-brand-blue text-dark-muted">
         <div className="page-shell flex min-h-7 items-center justify-center gap-4 text-[11px] sm:min-h-8 sm:justify-between">
           <p className="hidden sm:block">Good tech. Great possibilities.</p>
           <Link
             to="/#contact"
             className="flex min-h-7 items-center gap-1.5 hover:text-inverse sm:min-h-8"
-          >
-            Visit us in Narayangarh{" "}
+          >Visit us in Narayangarh{" "}
             <ArrowUpRight size={12} aria-hidden="true" />
           </Link>
         </div>
@@ -177,7 +169,7 @@ export default function Navbar() {
             aria-current={location.pathname === "/cart" ? "page" : undefined}
             className="relative flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-lg px-2 text-sm text-secondary hover:bg-surface-soft"
           >
-            <ShoppingBag size={22} aria-hidden="true" />
+            <ShoppingCart size={32} strokeWidth={1.6} aria-hidden="true" />
             <span className="hidden lg:inline">Cart</span>
             {cartItemCount > 0 && (
               <span
@@ -188,6 +180,7 @@ export default function Navbar() {
               </span>
             )}
           </Link>
+          <ThemeToggle />
           <button
             ref={menuButtonRef}
             type="button"
@@ -216,19 +209,15 @@ export default function Navbar() {
                 ? "page"
                 : undefined
             }
-            className={`flex min-h-12 items-center gap-2 border-b-2 pr-6 text-sm font-semibold ${location.pathname === "/" && !selectedCategory ? "border-brand text-brand" : "border-transparent text-secondary"}`}
-          >
-            Shop all
-            <ArrowUpRight size={14} aria-hidden="true" />
+            className={`flex min-h-12 items-center gap-2 border-b-2 pr-6 text-sm font-semibold ${location.pathname === "/" && !selectedCategory ? "border-brand text-brand-ink" : "border-transparent text-secondary"}`}
+          >Shop all<ArrowUpRight size={14} aria-hidden="true" />
           </Link>
           {navLinks}
           <Link
             to="/#contact"
             onClick={close}
             className="ml-auto text-xs text-muted hover:text-secondary-hover"
-          >
-            Need a hand?
-          </Link>
+          >Need a hand?</Link>
         </div>
       </nav>
       {open === "mobile" && (
@@ -241,18 +230,12 @@ export default function Navbar() {
             to="/#products"
             onClick={close}
             className="flex min-h-12 items-center text-sm font-semibold text-secondary"
-          >
-            Shop all products
-          </Link>
+          >Shop all products</Link>
           {navLinks}
           <div className="mt-2 grid grid-cols-2 gap-2 border-t border-line pt-4">
             {accountLinks}
-            <Link className="text-link" to="/#faqs" onClick={close}>
-              FAQs
-            </Link>
-            <Link className="text-link" to="/#contact" onClick={close}>
-              Contact us
-            </Link>
+            <Link className="text-link" to="/#faqs" onClick={close}>FAQs</Link>
+            <Link className="text-link" to="/#contact" onClick={close}>Contact us</Link>
           </div>
         </nav>
       )}
