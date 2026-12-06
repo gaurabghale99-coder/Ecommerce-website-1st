@@ -1,16 +1,11 @@
-import React from 'react'
-import ProdcutCard from './ProdcutCard'
-const ProductGrid = ({products}) => {
-    console.log(products)
-  return (
-    <div className="my-10 grid grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-8 lg:my-16 lg:grid-cols-3 xl:grid-cols-4">
-        {
-            products.map((product) => {
-                return <ProdcutCard key={product.id} product={product} />
-            })
-        }
-    </div>
-  )
-}
+﻿import ProductCard from "./ProdcutCard";
 
-export default ProductGrid
+export default function ProductGrid({ products }) {
+  return (
+    <div className="grid grid-cols-1 gap-4 min-[480px]:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 xl:gap-6">
+      {products.map((product) => (
+        <ProductCard key={product.id} product={product} />
+      ))}
+    </div>
+  );
+}

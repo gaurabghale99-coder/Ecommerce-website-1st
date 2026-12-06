@@ -1,0 +1,1318 @@
+[
+  {
+    "id": 1,
+    "feed": "graphics",
+    "sourceId": 13601,
+    "title": "ASUS Dual GeForce RTX 5060 OC 8GB",
+    "description": "A compact Blackwell graphics card with 8GB of GDDR7 memory, dual Axial-tech fans, and a choice of quiet or performance BIOS settings.",
+    "specifications": [
+      {
+        "label": "GPU",
+        "value": "NVIDIA GeForce RTX 5060"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB GDDR7"
+      },
+      {
+        "label": "Memory bus",
+        "value": "128-bit"
+      },
+      {
+        "label": "Interface",
+        "value": "PCI Express 5.0"
+      },
+      {
+        "label": "Outputs",
+        "value": "1 × HDMI 2.1b, 3 × DisplayPort 2.1b"
+      },
+      {
+        "label": "Recommended PSU",
+        "value": "550W"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "feed": "graphics",
+    "sourceId": 14377,
+    "title": "MSI GeForce RTX 5060 Ti VENTUS 2X 16GB",
+    "description": "This dual-fan VENTUS card pairs the RTX 5060 Ti with 16GB GDDR7 memory for graphics-intensive games and creative applications.",
+    "specifications": [
+      {
+        "label": "GPU",
+        "value": "NVIDIA GeForce RTX 5060 Ti"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB GDDR7"
+      },
+      {
+        "label": "Architecture",
+        "value": "NVIDIA Blackwell"
+      },
+      {
+        "label": "Memory bus",
+        "value": "128-bit"
+      },
+      {
+        "label": "Interface",
+        "value": "PCI Express 5.0"
+      },
+      {
+        "label": "Cooling",
+        "value": "VENTUS 2X dual-fan"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "feed": "graphics",
+    "sourceId": 14380,
+    "title": "PNY GeForce RTX 5070 ARGB 12GB",
+    "description": "An RTX 5070 graphics card combining 12GB GDDR7 memory with ARGB lighting, Blackwell architecture, and support for NVIDIA DLSS 4.",
+    "specifications": [
+      {
+        "label": "GPU",
+        "value": "NVIDIA GeForce RTX 5070"
+      },
+      {
+        "label": "Memory",
+        "value": "12GB GDDR7"
+      },
+      {
+        "label": "Architecture",
+        "value": "NVIDIA Blackwell"
+      },
+      {
+        "label": "Memory bus",
+        "value": "192-bit"
+      },
+      {
+        "label": "Interface",
+        "value": "PCI Express 5.0"
+      },
+      {
+        "label": "Lighting",
+        "value": "ARGB"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "feed": "graphics",
+    "sourceId": 14395,
+    "title": "XFX Swift Radeon RX 9070 XT 16GB",
+    "description": "The Swift cooling design brings triple-fan cooling to AMD's Radeon RX 9070 XT, with 16GB GDDR6 memory and RDNA 4 architecture.",
+    "specifications": [
+      {
+        "label": "GPU",
+        "value": "AMD Radeon RX 9070 XT"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB GDDR6"
+      },
+      {
+        "label": "Architecture",
+        "value": "AMD RDNA 4"
+      },
+      {
+        "label": "Memory bus",
+        "value": "256-bit"
+      },
+      {
+        "label": "Interface",
+        "value": "PCI Express 5.0"
+      },
+      {
+        "label": "Cooling",
+        "value": "Swift triple-fan"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "feed": "laptops",
+    "sourceId": 10023,
+    "title": "Lenovo Legion 5 15IRX10 — RTX 5050",
+    "description": "A Legion gaming laptop configured with a Core i7-13650HX processor, RTX 5050 graphics, and a 1TB SSD for games and larger projects.",
+    "specifications": [
+      {
+        "label": "Processor",
+        "value": "Intel Core i7-13650HX"
+      },
+      {
+        "label": "Graphics",
+        "value": "NVIDIA GeForce RTX 5050 8GB"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB RAM"
+      },
+      {
+        "label": "Storage",
+        "value": "1TB SSD"
+      },
+      {
+        "label": "Display",
+        "value": "15.3-inch FHD"
+      },
+      {
+        "label": "Model",
+        "value": "Legion 5 15IRX10"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "feed": "laptops",
+    "sourceId": 8491,
+    "title": "ASUS TUF Gaming A15 FA507 — RTX 4050",
+    "description": "The TUF A15 combines a Ryzen 7 processor and RTX 4050 graphics with a 144Hz display and 1TB of solid-state storage.",
+    "specifications": [
+      {
+        "label": "Processor",
+        "value": "AMD Ryzen 7 7735HS"
+      },
+      {
+        "label": "Graphics",
+        "value": "NVIDIA GeForce RTX 4050 6GB"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB RAM"
+      },
+      {
+        "label": "Storage",
+        "value": "1TB SSD"
+      },
+      {
+        "label": "Display",
+        "value": "15.6-inch FHD, 144Hz"
+      },
+      {
+        "label": "Model",
+        "value": "TUF Gaming A15 FA507"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "feed": "laptops",
+    "sourceId": 10342,
+    "title": "HP Victus 15 — Ryzen 5 / RTX 3050",
+    "description": "A Victus 15 gaming configuration with Ryzen 5 8645HS processing, dedicated RTX 3050 graphics, and a 15.6-inch Full HD display.",
+    "specifications": [
+      {
+        "label": "Processor",
+        "value": "AMD Ryzen 5 8645HS"
+      },
+      {
+        "label": "Graphics",
+        "value": "NVIDIA GeForce RTX 3050 6GB"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB RAM"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB SSD"
+      },
+      {
+        "label": "Display",
+        "value": "15.6-inch FHD"
+      },
+      {
+        "label": "Series",
+        "value": "HP Victus 15"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "feed": "laptops",
+    "sourceId": 11348,
+    "title": "Lenovo IdeaPad Slim 3 — Ryzen 5 7535HS",
+    "description": "An everyday IdeaPad with a 15.3-inch WUXGA IPS screen, 16GB memory, and a 512GB SSD for work, study, and personal projects.",
+    "specifications": [
+      {
+        "label": "Processor",
+        "value": "AMD Ryzen 5 7535HS"
+      },
+      {
+        "label": "Graphics",
+        "value": "Integrated AMD Radeon"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB RAM"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB SSD"
+      },
+      {
+        "label": "Display",
+        "value": "15.3-inch WUXGA IPS"
+      },
+      {
+        "label": "Series",
+        "value": "IdeaPad Slim 3"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "feed": "monitors",
+    "sourceId": 15512,
+    "title": "Dahua LM27-E341AY 27-inch QHD 275Hz",
+    "description": "A 27-inch IPS gaming display with QHD resolution, a 275Hz maximum refresh rate, and an adjustable stand for your desktop setup.",
+    "specifications": [
+      {
+        "label": "Screen size",
+        "value": "27 inches"
+      },
+      {
+        "label": "Resolution",
+        "value": "2560 × 1440 QHD"
+      },
+      {
+        "label": "Panel",
+        "value": "IPS"
+      },
+      {
+        "label": "Refresh rate",
+        "value": "Up to 275Hz"
+      },
+      {
+        "label": "Response time",
+        "value": "0.5ms OD"
+      },
+      {
+        "label": "HDR",
+        "value": "HDR10"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "feed": "monitors",
+    "sourceId": 15263,
+    "title": "Samsung Odyssey G5 G55C 27-inch QHD",
+    "description": "A curved 27-inch Odyssey monitor with a 1000R VA panel, QHD resolution, and a 165Hz refresh rate for gaming and entertainment.",
+    "specifications": [
+      {
+        "label": "Screen size",
+        "value": "27 inches"
+      },
+      {
+        "label": "Resolution",
+        "value": "2560 × 1440 QHD"
+      },
+      {
+        "label": "Panel",
+        "value": "VA, 1000R curved"
+      },
+      {
+        "label": "Refresh rate",
+        "value": "165Hz"
+      },
+      {
+        "label": "Response time",
+        "value": "1ms MPRT"
+      },
+      {
+        "label": "Adaptive sync",
+        "value": "AMD FreeSync"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "feed": "monitors",
+    "sourceId": 14425,
+    "title": "MSI MAG 274QPF X32 27-inch QHD 320Hz",
+    "description": "A Rapid IPS gaming monitor combining 27-inch QHD resolution with a 320Hz refresh rate and HDMI and DisplayPort connections.",
+    "specifications": [
+      {
+        "label": "Screen size",
+        "value": "27 inches"
+      },
+      {
+        "label": "Resolution",
+        "value": "2560 × 1440 QHD"
+      },
+      {
+        "label": "Panel",
+        "value": "Rapid IPS"
+      },
+      {
+        "label": "Refresh rate",
+        "value": "320Hz"
+      },
+      {
+        "label": "Adaptive sync",
+        "value": "Adaptive-Sync"
+      },
+      {
+        "label": "Connections",
+        "value": "HDMI, DisplayPort"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "feed": "monitors",
+    "sourceId": 12844,
+    "title": "ASUS TUF Gaming VG27AQ5A",
+    "description": "A QHD IPS display with a 210Hz refresh rate, FreeSync Premium support, and VESA mounting for a configurable gaming workstation.",
+    "specifications": [
+      {
+        "label": "Resolution",
+        "value": "2560 × 1440 QHD"
+      },
+      {
+        "label": "Panel",
+        "value": "IPS"
+      },
+      {
+        "label": "Refresh rate",
+        "value": "210Hz"
+      },
+      {
+        "label": "Response time",
+        "value": "0.3ms"
+      },
+      {
+        "label": "Connections",
+        "value": "HDMI 2.0, DisplayPort 1.4"
+      },
+      {
+        "label": "VESA mount",
+        "value": "100 × 100mm"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "feed": "mice",
+    "sourceId": 15348,
+    "title": "Logitech G502 X Wired",
+    "description": "A wired G502 X with a HERO 25K sensor, LIGHTFORCE switches, 13 programmable controls, and a dual-mode scroll wheel.",
+    "specifications": [
+      {
+        "label": "Sensor",
+        "value": "HERO 25K optical"
+      },
+      {
+        "label": "Sensitivity",
+        "value": "100–25,600 DPI"
+      },
+      {
+        "label": "Connection",
+        "value": "Wired USB"
+      },
+      {
+        "label": "Weight",
+        "value": "89g"
+      },
+      {
+        "label": "Programmable controls",
+        "value": "13"
+      },
+      {
+        "label": "Switches",
+        "value": "LIGHTFORCE hybrid optical-mechanical"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "feed": "mice",
+    "sourceId": 14774,
+    "title": "Razer DeathAdder V4 Pro",
+    "description": "A wireless ergonomic esports mouse with Razer's Focus Pro 45K sensor, optical switches, and support for polling rates up to 8,000Hz.",
+    "specifications": [
+      {
+        "label": "Sensor",
+        "value": "Focus Pro 45K Gen-2"
+      },
+      {
+        "label": "Sensitivity",
+        "value": "Up to 45,000 DPI"
+      },
+      {
+        "label": "Polling rate",
+        "value": "Up to 8,000Hz"
+      },
+      {
+        "label": "Connectivity",
+        "value": "HyperSpeed Wireless Gen-2, USB"
+      },
+      {
+        "label": "Weight",
+        "value": "56g black / 57g white"
+      },
+      {
+        "label": "Programmable buttons",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "feed": "mice",
+    "sourceId": 12662,
+    "title": "Logitech MX Master 4",
+    "description": "A productivity mouse with Darkfield tracking, MagSpeed scrolling, a horizontal thumb wheel, and haptic feedback for supported customization features.",
+    "specifications": [
+      {
+        "label": "Sensor",
+        "value": "Darkfield high precision"
+      },
+      {
+        "label": "Sensitivity",
+        "value": "200–8,000 DPI"
+      },
+      {
+        "label": "Buttons",
+        "value": "8"
+      },
+      {
+        "label": "Scrolling",
+        "value": "MagSpeed and horizontal thumb wheel"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth LE, Logi Bolt"
+      },
+      {
+        "label": "Battery",
+        "value": "650mAh rechargeable"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "feed": "mice",
+    "sourceId": 14446,
+    "title": "VXE R1 Pro Max",
+    "description": "A lightweight symmetrical wireless mouse with a PAW3395 sensor, a 500mAh battery, and support for polling rates up to 4,000Hz.",
+    "specifications": [
+      {
+        "label": "Sensor",
+        "value": "PixArt PAW3395"
+      },
+      {
+        "label": "Sensitivity",
+        "value": "Up to 26,000 DPI"
+      },
+      {
+        "label": "Polling rate",
+        "value": "Up to 4,000Hz"
+      },
+      {
+        "label": "Connectivity",
+        "value": "2.4GHz wireless, USB-C"
+      },
+      {
+        "label": "Weight",
+        "value": "54g"
+      },
+      {
+        "label": "Battery",
+        "value": "500mAh"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "feed": "keyboards",
+    "sourceId": 15411,
+    "title": "HAVIT Astralforce-3",
+    "description": "A compact 94-key mechanical keyboard with hot-swappable switches, a smart display, per-key RGB, and three connection modes.",
+    "specifications": [
+      {
+        "label": "Layout",
+        "value": "94-key compact"
+      },
+      {
+        "label": "Switches",
+        "value": "Hot-swappable mechanical"
+      },
+      {
+        "label": "Connectivity",
+        "value": "USB-C, Bluetooth 5.0, 2.4GHz"
+      },
+      {
+        "label": "Mount",
+        "value": "Gasket"
+      },
+      {
+        "label": "Lighting",
+        "value": "Per-key RGB"
+      },
+      {
+        "label": "Battery",
+        "value": "3750mAh"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "feed": "keyboards",
+    "sourceId": 13899,
+    "title": "AJAZZ AK35I V4 QMK",
+    "description": "A full-size mechanical keyboard with QMK/VIA support, a TFT display, a volume knob, and a 10,000mAh battery for wireless use.",
+    "specifications": [
+      {
+        "label": "Layout",
+        "value": "104-key full-size"
+      },
+      {
+        "label": "Switches",
+        "value": "Hot-swappable Avocado"
+      },
+      {
+        "label": "Connectivity",
+        "value": "USB-C, Bluetooth, 2.4GHz"
+      },
+      {
+        "label": "Firmware",
+        "value": "QMK / VIA"
+      },
+      {
+        "label": "Display",
+        "value": "1.14-inch TFT"
+      },
+      {
+        "label": "Battery",
+        "value": "10,000mAh"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "feed": "keyboards",
+    "sourceId": 11124,
+    "title": "AULA F98 Reaper Switch",
+    "description": "A 98-key mechanical keyboard with Reaper switches, tri-mode connectivity, RGB lighting, and a rechargeable 4000mAh battery.",
+    "specifications": [
+      {
+        "label": "Layout",
+        "value": "98-key compact"
+      },
+      {
+        "label": "Switches",
+        "value": "Reaper mechanical"
+      },
+      {
+        "label": "Connectivity",
+        "value": "USB-C, Bluetooth, 2.4GHz"
+      },
+      {
+        "label": "Lighting",
+        "value": "RGB"
+      },
+      {
+        "label": "Battery",
+        "value": "4000mAh"
+      },
+      {
+        "label": "Key rollover",
+        "value": "Full N-key rollover"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "feed": "keyboards",
+    "sourceId": 8550,
+    "title": "Dareu Z82 Aqua Switch",
+    "description": "An 82-key keyboard with Aqua mechanical switches, PBT keycaps, a multimedia knob, and wired, Bluetooth, or 2.4GHz connections.",
+    "specifications": [
+      {
+        "label": "Layout",
+        "value": "75%, 82 keys"
+      },
+      {
+        "label": "Switches",
+        "value": "Aqua mechanical"
+      },
+      {
+        "label": "Connectivity",
+        "value": "USB-C, Bluetooth, 2.4GHz"
+      },
+      {
+        "label": "Keycaps",
+        "value": "PBT"
+      },
+      {
+        "label": "Lighting",
+        "value": "White LED"
+      },
+      {
+        "label": "Battery",
+        "value": "2000mAh"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "feed": "graphics",
+    "sourceId": 14401,
+    "title": "GIGABYTE AORUS MASTER GeForce RTX 5070 Ti 16GB",
+    "description": "An AORUS MASTER graphics card with 16GB GDDR7 memory, triple-fan cooling, and RGB lighting for a performance-focused desktop build.",
+    "specifications": [
+      {
+        "label": "GPU",
+        "value": "NVIDIA GeForce RTX 5070 Ti"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB GDDR7"
+      },
+      {
+        "label": "Architecture",
+        "value": "NVIDIA Blackwell"
+      },
+      {
+        "label": "Memory bus",
+        "value": "256-bit"
+      },
+      {
+        "label": "Cooling",
+        "value": "AORUS MASTER triple-fan"
+      },
+      {
+        "label": "Lighting",
+        "value": "RGB"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "feed": "graphics",
+    "sourceId": 13222,
+    "title": "GIGABYTE GeForce RTX 5080 WINDFORCE OC 16GB",
+    "description": "This RTX 5080 pairs a 256-bit GDDR7 memory interface with WINDFORCE cooling and dual BIOS modes in an NVIDIA SFF-ready design.",
+    "specifications": [
+      {
+        "label": "GPU",
+        "value": "NVIDIA GeForce RTX 5080"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB GDDR7"
+      },
+      {
+        "label": "Memory bus",
+        "value": "256-bit"
+      },
+      {
+        "label": "Cooling",
+        "value": "WINDFORCE"
+      },
+      {
+        "label": "BIOS",
+        "value": "Performance / Silent"
+      },
+      {
+        "label": "Design",
+        "value": "NVIDIA SFF-ready"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "feed": "graphics",
+    "sourceId": 6441,
+    "title": "Intel Arc B580 Photon 12G OC",
+    "description": "A factory-overclocked Arc B580 with 12GB GDDR6 memory, 20 Xe cores, and HDMI 2.1 and DisplayPort 2.1 display connections.",
+    "specifications": [
+      {
+        "label": "GPU",
+        "value": "Intel Arc B580"
+      },
+      {
+        "label": "Memory",
+        "value": "12GB GDDR6"
+      },
+      {
+        "label": "Xe cores",
+        "value": "20"
+      },
+      {
+        "label": "Core frequency",
+        "value": "2850MHz"
+      },
+      {
+        "label": "Memory bandwidth",
+        "value": "456GB/s"
+      },
+      {
+        "label": "Outputs",
+        "value": "1 × HDMI 2.1, 3 × DisplayPort 2.1"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "feed": "graphics",
+    "sourceId": 14359,
+    "title": "GIGABYTE GeForce RTX 5050 WINDFORCE 8GB",
+    "description": "An entry-level Blackwell graphics card with 8GB GDDR6 memory, WINDFORCE dual-fan cooling, and support for DLSS 4 and ray tracing.",
+    "specifications": [
+      {
+        "label": "GPU",
+        "value": "NVIDIA GeForce RTX 5050"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB GDDR6"
+      },
+      {
+        "label": "Architecture",
+        "value": "NVIDIA Blackwell"
+      },
+      {
+        "label": "Memory bus",
+        "value": "128-bit"
+      },
+      {
+        "label": "Cooling",
+        "value": "WINDFORCE dual-fan"
+      },
+      {
+        "label": "Upscaling",
+        "value": "NVIDIA DLSS 4"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "feed": "laptops",
+    "sourceId": 8973,
+    "title": "Acer Nitro V 16 AI — RTX 5050",
+    "description": "A 16-inch Nitro gaming laptop with a Ryzen 5 240 processor, RTX 5050 graphics, and a 180Hz WUXGA IPS display.",
+    "specifications": [
+      {
+        "label": "Processor",
+        "value": "AMD Ryzen 5 240"
+      },
+      {
+        "label": "Graphics",
+        "value": "NVIDIA GeForce RTX 5050 8GB"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB RAM"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB SSD"
+      },
+      {
+        "label": "Display",
+        "value": "16-inch WUXGA IPS, 180Hz"
+      },
+      {
+        "label": "Keyboard",
+        "value": "Backlit"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "feed": "laptops",
+    "sourceId": 10351,
+    "title": "Dell Inspiron 14 7440 2-in-1 — Core 5",
+    "description": "A convertible Inspiron with a 14-inch touch display, Core 5 120U processing, and 1TB storage for work and flexible everyday use.",
+    "specifications": [
+      {
+        "label": "Processor",
+        "value": "Intel Core 5 120U"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB RAM"
+      },
+      {
+        "label": "Storage",
+        "value": "1TB SSD"
+      },
+      {
+        "label": "Display",
+        "value": "14-inch touch"
+      },
+      {
+        "label": "Design",
+        "value": "360-degree convertible"
+      },
+      {
+        "label": "Model",
+        "value": "Inspiron 14 7440"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "feed": "laptops",
+    "sourceId": 8968,
+    "title": "Dell Pro 14 Plus — Ryzen 5 Pro 230",
+    "description": "A business-focused 14-inch laptop with Ryzen 5 Pro processing, Radeon 760M graphics, modern wireless connectivity, and Windows 11 Pro.",
+    "specifications": [
+      {
+        "label": "Processor",
+        "value": "AMD Ryzen 5 Pro 230"
+      },
+      {
+        "label": "Graphics",
+        "value": "AMD Radeon 760M"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB RAM"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB SSD"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi 7, Bluetooth 5.4"
+      },
+      {
+        "label": "Operating system",
+        "value": "Windows 11 Pro"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "feed": "laptops",
+    "sourceId": 10605,
+    "title": "Acer Aspire 14 AI — Core Ultra 7 256V",
+    "description": "An Aspire AI ultrabook with a Core Ultra 7 256V processor, Intel Arc 140V graphics, a 14-inch IPS display, and 1TB SSD.",
+    "specifications": [
+      {
+        "label": "Processor",
+        "value": "Intel Core Ultra 7 256V"
+      },
+      {
+        "label": "Graphics",
+        "value": "Intel Arc 140V"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB RAM"
+      },
+      {
+        "label": "Storage",
+        "value": "1TB SSD"
+      },
+      {
+        "label": "Display",
+        "value": "14-inch WUXGA IPS"
+      },
+      {
+        "label": "Resolution",
+        "value": "1920 × 1200"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "feed": "monitors",
+    "sourceId": 12796,
+    "title": "GIGABYTE MO27Q28G 27-inch OLED 280Hz",
+    "description": "A 27-inch QHD OLED monitor with a 280Hz refresh rate, 0.03ms response time, USB-C connectivity, and a built-in USB hub.",
+    "specifications": [
+      {
+        "label": "Screen size",
+        "value": "27 inches"
+      },
+      {
+        "label": "Resolution",
+        "value": "2560 × 1440 QHD"
+      },
+      {
+        "label": "Panel",
+        "value": "OLED"
+      },
+      {
+        "label": "Refresh rate",
+        "value": "280Hz"
+      },
+      {
+        "label": "Response time",
+        "value": "0.03ms"
+      },
+      {
+        "label": "Connectivity",
+        "value": "HDMI 2.1, DisplayPort 1.4, USB-C"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "feed": "monitors",
+    "sourceId": 7857,
+    "title": "Dell UltraSharp U2723QE 27-inch 4K USB-C",
+    "description": "A 27-inch 4K professional monitor with an IPS Black panel, a USB-C hub with 90W power delivery, and an adjustable stand.",
+    "specifications": [
+      {
+        "label": "Screen size",
+        "value": "27 inches"
+      },
+      {
+        "label": "Resolution",
+        "value": "3840 ? 2160 UHD"
+      },
+      {
+        "label": "Panel",
+        "value": "IPS Black"
+      },
+      {
+        "label": "Color gamut",
+        "value": "98% DCI-P3"
+      },
+      {
+        "label": "USB-C charging",
+        "value": "90W power delivery"
+      },
+      {
+        "label": "Connections",
+        "value": "USB-C, HDMI, DisplayPort, RJ-45 Ethernet"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "feed": "monitors",
+    "sourceId": 7821,
+    "title": "AOC 25G4S 24.5-inch Fast IPS 310Hz",
+    "description": "A 24.5-inch Full HD esports display with a Fast IPS panel, a height-adjustable stand, and refresh rates up to 310Hz over DisplayPort.",
+    "specifications": [
+      {
+        "label": "Screen size",
+        "value": "24.5 inches"
+      },
+      {
+        "label": "Resolution",
+        "value": "1920 ? 1080 FHD"
+      },
+      {
+        "label": "Panel",
+        "value": "Fast IPS"
+      },
+      {
+        "label": "Refresh rate",
+        "value": "Up to 310Hz OC over DisplayPort"
+      },
+      {
+        "label": "Response time",
+        "value": "0.3ms MPRT / 1ms GtG"
+      },
+      {
+        "label": "Connections",
+        "value": "2 ? HDMI 2.0, 1 ? DisplayPort 1.4"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "feed": "monitors",
+    "sourceId": 15313,
+    "title": "Huntkey G2456 23.8-inch FHD 180Hz",
+    "description": "A compact Full HD IPS monitor with a 180Hz refresh rate, FreeSync, and HDMI and DisplayPort inputs for a smaller gaming desk.",
+    "specifications": [
+      {
+        "label": "Screen size",
+        "value": "23.8 inches"
+      },
+      {
+        "label": "Resolution",
+        "value": "1920 × 1080 FHD"
+      },
+      {
+        "label": "Panel",
+        "value": "IPS"
+      },
+      {
+        "label": "Refresh rate",
+        "value": "180Hz"
+      },
+      {
+        "label": "Response time",
+        "value": "1ms"
+      },
+      {
+        "label": "Connections",
+        "value": "HDMI, DisplayPort 1.4, audio out"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "feed": "mice",
+    "sourceId": 15454,
+    "title": "Redragon K1NG M916 LIT",
+    "description": "A 49g tri-mode mouse with a PAW8925 sensor, five programmable buttons, and a 1,000Hz polling rate for a compact gaming setup.",
+    "specifications": [
+      {
+        "label": "Sensor",
+        "value": "PixArt PAW8925"
+      },
+      {
+        "label": "Sensitivity",
+        "value": "Up to 26,000 DPI"
+      },
+      {
+        "label": "Polling rate",
+        "value": "1,000Hz"
+      },
+      {
+        "label": "Connectivity",
+        "value": "2.4GHz, Bluetooth, USB-C"
+      },
+      {
+        "label": "Weight",
+        "value": "Approximately 49g"
+      },
+      {
+        "label": "Programmable buttons",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "feed": "mice",
+    "sourceId": 13973,
+    "title": "AJAZZ AJ159 V2 MC",
+    "description": "A tri-mode gaming mouse with a PAW3311 sensor and a hot-swappable 300mAh battery, available with programmable button controls.",
+    "specifications": [
+      {
+        "label": "Sensor",
+        "value": "PixArt PAW3311"
+      },
+      {
+        "label": "Sensitivity",
+        "value": "Up to 24,000 DPI"
+      },
+      {
+        "label": "Polling rate",
+        "value": "Up to 1,000Hz"
+      },
+      {
+        "label": "Connectivity",
+        "value": "2.4GHz, Bluetooth, USB-C"
+      },
+      {
+        "label": "Weight",
+        "value": "Approximately 54g"
+      },
+      {
+        "label": "Battery",
+        "value": "300mAh hot-swappable"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "feed": "mice",
+    "sourceId": 14558,
+    "title": "ATK Blazing Sky F1 V2 Extreme 2.0",
+    "description": "A compact wireless gaming mouse with a PAW3950 Ultra sensor, Omron optical switches, and an included GEM 8K receiver.",
+    "specifications": [
+      {
+        "label": "Sensor",
+        "value": "PixArt PAW3950 Ultra"
+      },
+      {
+        "label": "Sensitivity",
+        "value": "10–42,000 DPI"
+      },
+      {
+        "label": "Polling rate",
+        "value": "Up to 8,000Hz"
+      },
+      {
+        "label": "Connectivity",
+        "value": "2.4GHz wireless, wired"
+      },
+      {
+        "label": "Weight",
+        "value": "38 ± 2g"
+      },
+      {
+        "label": "Battery",
+        "value": "200mAh"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "feed": "mice",
+    "sourceId": 15379,
+    "title": "Havit STARBLAZE-3",
+    "description": "A nine-button tri-mode mouse combining a PAW3395 optical sensor, a 700mAh rechargeable battery, and wired or wireless connections.",
+    "specifications": [
+      {
+        "label": "Sensor",
+        "value": "PixArt PAW3395"
+      },
+      {
+        "label": "Sensitivity",
+        "value": "Up to 26,000 DPI"
+      },
+      {
+        "label": "Connectivity",
+        "value": "USB-C, 2.4GHz, Bluetooth"
+      },
+      {
+        "label": "Buttons",
+        "value": "9"
+      },
+      {
+        "label": "Weight",
+        "value": "99g"
+      },
+      {
+        "label": "Battery",
+        "value": "700mAh"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "feed": "keyboards",
+    "sourceId": 11704,
+    "title": "AJAZZ AC100MAX",
+    "description": "A 100-key keyboard with a CNC aluminium body, gasket mounting, a display screen, and hot-swappable switch support for a customizable desk setup.",
+    "specifications": [
+      {
+        "label": "Layout",
+        "value": "98%, 100 keys"
+      },
+      {
+        "label": "Case",
+        "value": "CNC aluminium"
+      },
+      {
+        "label": "Mount",
+        "value": "Gasket"
+      },
+      {
+        "label": "Plate",
+        "value": "FR4"
+      },
+      {
+        "label": "Connectivity",
+        "value": "USB-C, Bluetooth, 2.4GHz"
+      },
+      {
+        "label": "Keycaps",
+        "value": "Double-shot PBT"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "feed": "keyboards",
+    "sourceId": 15406,
+    "title": "HAVIT KB922L",
+    "description": "A compact wired mechanical keyboard with 68 keys, PBT keycaps, RGB backlighting, and full N-key rollover.",
+    "specifications": [
+      {
+        "label": "Layout",
+        "value": "68-key compact"
+      },
+      {
+        "label": "Switches",
+        "value": "Mechanical"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wired USB"
+      },
+      {
+        "label": "Keycaps",
+        "value": "PBT"
+      },
+      {
+        "label": "Lighting",
+        "value": "RGB, 17 modes"
+      },
+      {
+        "label": "Cable length",
+        "value": "1.6m"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "feed": "keyboards",
+    "sourceId": 8504,
+    "title": "Dareu EK104 Dream Switch",
+    "description": "A full-size wired mechanical keyboard with Dream switches, PBT keycaps, RGB lighting, and N-key rollover for typing and gaming.",
+    "specifications": [
+      {
+        "label": "Layout",
+        "value": "104-key full-size"
+      },
+      {
+        "label": "Switches",
+        "value": "Dareu Dream"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wired USB"
+      },
+      {
+        "label": "Keycaps",
+        "value": "Double-shot PBT"
+      },
+      {
+        "label": "Lighting",
+        "value": "RGB"
+      },
+      {
+        "label": "Key rollover",
+        "value": "N-key rollover"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "feed": "keyboards",
+    "sourceId": 11264,
+    "title": "AULA S75 Pro Star Vector",
+    "description": "A 75% mechanical keyboard with Star Vector switches, wireless connectivity, RGB lighting, and a 4000mAh rechargeable battery.",
+    "specifications": [
+      {
+        "label": "Layout",
+        "value": "75% compact"
+      },
+      {
+        "label": "Switches",
+        "value": "Star Vector mechanical"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wireless"
+      },
+      {
+        "label": "Lighting",
+        "value": "RGB"
+      },
+      {
+        "label": "Battery",
+        "value": "4000mAh"
+      }
+    ]
+  }
+]

@@ -1,54 +1,284 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
-
+﻿@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700;750;800&display=swap");
 @import "tailwindcss";
 
-body {
-  font-family: "poppins";
-  overflow-x: hidden;
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  /* 60% neutral surfaces; 30% DOS blue structure; 10% DOS red actions. */
+  --color-canvas: #f8fafc;
+  --color-surface: #ffffff;
+  --color-hero: #eaf3f8;
+  --color-surface-soft: #f8fafc;
+  --color-surface-hover: #eaf3f8;
+  --color-secondary: #004b76;
+  --color-secondary-hover: #003b60;
+  --color-ink: #1e293b;
+  --color-body: #1e293b;
+  --color-muted: #64748b;
+  --color-line: #e2e8f0;
+  --color-control: #64748b;
+  --color-control-hover: var(--color-secondary);
+  --color-brand: #b52b25;
+  --color-brand-hover: #92221d;
+  --color-brand-active: #7a1c18;
+  --color-whatsapp: #25d366;
+  --color-facebook: #0866ff;
+  --color-focus: var(--color-secondary);
+  --color-selection: #fbecea;
+  --color-inverse: #ffffff;
+  --color-dark-muted: #e0edf5;
+  --color-dark-subtle: #c4d8e6;
+  --color-dark-line: #87afc9;
+  --color-notice: var(--color-hero);
+  --color-notice-ink: var(--color-secondary);
+  --color-notice-line: #b7d0e0;
+  --color-error: #b42318;
+  --color-error-soft: #fef3f2;
+  --color-success: #166534;
+  --color-success-soft: #f0fdf4;
+  --color-disabled: #e2e8f0;
+  --color-disabled-ink: #64748b;
+  --spacing: 0.25rem;
+  --radius-card: 1rem;
+  --radius-control: 0.5rem;
+  --shadow-card: 0 4px 24px -12px
+    color-mix(in srgb, var(--color-ink) 16%, transparent);
+  --shadow-lift: 0 12px 32px -16px
+    color-mix(in srgb, var(--color-ink) 24%, transparent);
+  --shadow-sm:
+    0 1px 3px 0 color-mix(in srgb, var(--color-ink) 10%, transparent),
+    0 1px 2px -1px color-mix(in srgb, var(--color-ink) 10%, transparent);
+  --shadow-lg:
+    0 10px 15px -3px color-mix(in srgb, var(--color-ink) 10%, transparent),
+    0 4px 6px -4px color-mix(in srgb, var(--color-ink) 10%, transparent);
+  --drop-shadow-2xl: 0 25px 25px
+    color-mix(in srgb, var(--color-ink) 15%, transparent);
 }
 
-/* The navigation is fixed, so reserve its actual compact/mobile height. */
-.app-content {
-  padding-top: 8.75rem;
-}
-
-img {
-  max-width: 100%;
-}
-
-.bg {
-  background: url("/imgs/showcase/bg-img.png");
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: 100% 100%;
-  background-color: white;
-  height: 80vh;
-}
-
-/* Keep the full wide banner visible on mobile instead of cropping its sides. */
-@media (max-width: 767px) {
-  .bg {
-    aspect-ratio: 768 / 368;
-    background-color: #1232a5;
-    background-size: 100% 100%;
-    height: auto;
-  }
-}
-
-@media (min-width: 640px) {
-  .app-content {
-    padding-top: 7.5rem;
-  }
-}
-
-@media (min-width: 768px) {
-  .app-content {
-    padding-top: 9rem;
-  }
-}
-
-@media (max-width: 374px) {
+@layer base {
   html {
-    font-size: 15px;
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--store-header-height, 12rem) + 1rem);
+  }
+  body {
+    @apply m-0 bg-canvas font-sans text-ink antialiased;
+  }
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+  button,
+  a {
+    @apply transition-colors duration-200;
+  }
+  button:not(:disabled),
+  select {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 4px;
+  }
+  ::selection {
+    @apply bg-selection text-ink;
+  }
+  img {
+    @apply block max-w-full;
+  }
+  h1,
+  h2,
+  h3 {
+    color: var(--color-secondary);
+    text-wrap: balance;
+  }
+  summary {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .page-shell {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+    padding-left: max(1rem, env(safe-area-inset-left));
+    padding-right: max(1rem, env(safe-area-inset-right));
+  }
+  .section-space {
+    @apply py-8 sm:py-12 lg:py-16;
+  }
+  .eyebrow {
+    @apply text-xs font-bold uppercase tracking-[0.18em] text-secondary;
+  }
+  .section-title {
+    @apply text-2xl font-bold tracking-tight sm:text-3xl;
+  }
+  .btn-primary {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-control bg-brand px-6 py-3 text-sm font-semibold text-inverse hover:bg-brand-hover active:bg-brand-active disabled:bg-disabled disabled:text-disabled-ink;
+  }
+  .btn-secondary {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-control border border-line bg-surface px-6 py-3 text-sm font-semibold text-secondary hover:border-control-hover hover:bg-surface-soft active:bg-surface-hover disabled:border-line disabled:bg-disabled disabled:text-disabled-ink;
+  }
+  .icon-button {
+    @apply inline-flex size-11 shrink-0 items-center justify-center rounded-control text-secondary hover:bg-surface-hover hover:text-secondary-hover active:bg-surface-hover disabled:text-disabled-ink;
+  }
+  .field {
+    @apply min-h-12 w-full min-w-0 rounded-control border border-control bg-surface px-4 py-3 text-base text-ink placeholder:text-muted focus:border-focus focus:outline-2 focus:outline-offset-2 focus:outline-focus lg:text-sm disabled:border-line disabled:bg-disabled disabled:text-disabled-ink;
+  }
+  .field-label {
+    @apply mb-2 block text-sm font-semibold;
+  }
+  .panel {
+    @apply rounded-card border border-line bg-surface shadow-card;
+  }
+  .text-link {
+    @apply inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-secondary hover:text-secondary-hover;
+  }
+  .breadcrumb {
+    @apply mb-8 flex min-h-11 flex-wrap items-center gap-2 text-sm text-muted;
+  }
+  .product-card {
+    @apply flex h-full min-w-0 flex-col overflow-hidden rounded-card border border-line bg-surface transition duration-200 hover:border-control hover:shadow-lift;
+  }
+  .quantity-control {
+    @apply inline-flex items-center rounded-control border border-line bg-surface;
+  }
+  .quantity-control button {
+    @apply inline-flex size-11 items-center justify-center rounded-control text-secondary hover:bg-surface-hover active:bg-surface-hover disabled:bg-disabled disabled:text-disabled-ink;
+  }
+  .quantity-control output {
+    @apply min-w-8 text-center text-sm font-semibold tabular-nums;
+  }
+}
+
+.store-header {
+  padding-top: env(safe-area-inset-top);
+}
+.mobile-navigation {
+  max-height: calc(100dvh - var(--store-header-height, 10rem));
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+.product-search-results {
+  max-height: min(360px, var(--search-available-height, 45dvh));
+}
+@media (min-width: 640px) {
+  .page-shell {
+    padding-left: max(1.5rem, env(safe-area-inset-left));
+    padding-right: max(1.5rem, env(safe-area-inset-right));
+  }
+}
+@media (min-width: 1024px) {
+  .page-shell {
+    padding-left: max(2rem, env(safe-area-inset-left));
+    padding-right: max(2rem, env(safe-area-inset-right));
+  }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  .store-header .header-notice,
+  .store-header .header-account {
+    display: none;
+  }
+  .store-header .header-layout {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    column-gap: 0.75rem;
+    padding-block: 0.5rem;
+  }
+  .store-header .store-brand img {
+    width: 6rem;
+  }
+  .store-header .product-search {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .store-header .header-actions {
+    grid-column: 3;
+    gap: 0.25rem;
+  }
+}
+@media (hover: none) and (pointer: coarse) {
+  .field {
+    font-size: 1rem;
+  }
+}
+
+.hero-orbit {
+  border: 1px solid var(--color-line);
+  border-radius: 50%;
+}
+.hero-product {
+  filter: drop-shadow(
+    0 24px 18px color-mix(in srgb, var(--color-ink) 16%, transparent)
+  );
+}
+.product-image {
+  transition: transform 200ms ease;
+}
+.product-card:hover .product-image {
+  transform: translateY(-4px);
+}
+
+.product-carousel-track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 82%;
+  gap: 1rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 0.25rem;
+  scrollbar-width: none;
+  padding: 0.5rem 0.25rem 1rem;
+}
+.product-carousel-track::-webkit-scrollbar {
+  display: none;
+}
+@media (min-width: 640px) {
+  .product-carousel-track {
+    grid-auto-columns: calc((100% - 1rem) / 2);
+  }
+}
+@media (min-width: 1024px) {
+  .product-carousel-track {
+    grid-auto-columns: calc((100% - 2rem) / 3);
+  }
+}
+@media (min-width: 1280px) {
+  .product-carousel-track {
+    grid-auto-columns: calc((100% - 3rem) / 4);
+  }
+}
+
+.field[aria-invalid="true"] {
+  border-color: var(--color-error);
+}
+.field[aria-invalid="true"]:focus {
+  outline-color: var(--color-error);
+}
+
+/* Keep focus visible against DOS blue panels without recoloring the logo. */
+.bg-secondary :focus-visible {
+  --color-focus: var(--color-inverse);
+  outline-color: var(--color-inverse);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
   }
 }

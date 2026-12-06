@@ -1,125 +1,259 @@
-import React, { useContext } from "react";
+import { useContext, useState } from "react";
+import { Link, useLocation, useNavigate } from "react-router-dom";
+import { ArrowLeft, ArrowRight, Info, MapPin, ShoppingBag } from "lucide-react";
 import { CartContext } from "../context/CartContext";
-import { Link, useNavigate } from "react-router-dom";
+import { AuthContext } from "../context/AuthContext";
+import { formatPrice } from "../utils/catalog";
+import OrderSummary from "../assets/components/OrderSummary";
+import EmptyState from "../assets/components/EmptyState";
+import FormField from "../assets/components/FormField";
 
-const Checkout = () => {
-  const { cart, clearCart } = useContext(CartContext);
+export default function Checkout() {
+  const { cart } = useContext(CartContext);
+  const { user } = useContext(AuthContext);
+  const [errors, setErrors] = useState({});
   const navigate = useNavigate();
-
+  const { state } = useLocation();
+  const delivery = state?.userId === user.id ? state.delivery || {} : {};
+  const [firstName, ...lastName] = user.fullName.split(/\s+/);
   const subtotal = cart.reduce(
-    (total, product) => total + product.price * product.quantity,
+    (sum, product) => sum + product.price * product.quantity,
     0,
   );
-
-  const shipping = subtotal > 0 ? 10 : 0;
-
-  const total = subtotal + shipping;
-
-  const handlePlaceOrder = (e) => {
-    e.preventDefault();
-
-    console.log("Order placed;", cart);
-
-    clearCart();
-    navigate("/order-success");
-    
+  const handlePlaceOrder = (event) => {
+    event.preventDefault();
+    if (!user || !cart.length) return;
+    const invalid = [...event.currentTarget.elements].filter(
+      (field) =>
+        field.willValidate &&
+        (!field.validity.valid || (field.required && !field.value.trim())),
+    );
+    if (invalid.length) {
+      setErrors(
+        Object.fromEntries(
+          invalid.map((field) => [
+            field.name,
+            field.validationMessage || "This field is required.",
+          ]),
+        ),
+      );
+      invalid[0].focus();
+      return;
+    }
+    const order = {
+      userId: user.id,
+      items: cart.map((item) => ({ ...item })),
+      delivery: Object.fromEntries(
+        [...new FormData(event.currentTarget)].map(([name, value]) => [
+          name,
+          value.trim(),
+        ]),
+      ),
+      subtotal,
+      shipping: 10,
+      total: subtotal + 10,
+    };
+    navigate("/order-success", { state: { order } });
   };
-
+  const clearError = (event) => {
+    const name = event.target.name;
+    if (errors[name])
+      setErrors((current) => ({ ...current, [name]: undefined }));
+  };
   return (
-    <div className="mx-auto max-w-4xl px-4 py-6 sm:p-6">
-      <Link
-        to="/"
-        className="inline-block mb-8 bg-slate-100 rounded-xl px-4 py-2 text-gray-600 hover:bg-slate-200 hover:text-black transition"
-      >
-        ← Back to Products
+    <div className="page-shell section-space">
+      <Link to="/cart" className="text-link mb-6">
+        <ArrowLeft size={16} aria-hidden="true" />
+        Back to cart
       </Link>
-
-      <h1 className="mb-6 text-2xl font-bold sm:text-3xl">Checkout</h1>
-
-      {cart.length === 0 ? (
-        <div className="bg-white shadow-md rounded-2xl p-8 text-center">
-          <p className="text-2xl font-semibold">No products to checkout.</p>
-
-          <Link
-            to="/"
-            className="inline-block mt-5 bg-blue-500 hover:bg-blue-600 text-white px-5 py-3 rounded-lg transition"
-          >
-            Continue Shopping
-          </Link>
-        </div>
+      {!cart.length ? (
+        <EmptyState
+          title="Nothing to check out just yet."
+          description="Add a product to your cart, then come back to review your order."
+        />
       ) : (
-        <div className="bg-white shadow-lg rounded-2xl overflow-hidden border border-gray-100">
-          <div className="bg-slate-900 rounded-2xl  text-white px-6 py-5">
-            <h2 className="text-2xl font-semibold">Order Summary</h2>
-            <p className="text-sm text-gray-300 mt-1">
-              Review your items before placing your order
+        <>
+          <div className="mb-8">
+            <p className="eyebrow mb-3">The final details</p>
+            <h1 className="section-title">Checkout.</h1>
+            <p className="mt-3 text-sm text-muted">
+              Review your items and add your delivery details.
+              <span className="mt-2 block break-all">Signed in as {user.email}</span>
             </p>
           </div>
-
-          <div className="p-4 sm:p-6">
-            <div className="space-y-4">
-              {cart.map((product) => (
-                <div
-                  key={product.id}
-                  className="flex items-center justify-between gap-4 py-4 border-b border-gray-200"
+          <div className="mb-8 flex items-start gap-3 rounded-xl border border-notice-line bg-notice p-4 text-sm leading-6 text-notice-ink">
+            <Info size={20} className="mt-0.5 shrink-0" aria-hidden="true" />
+            <p>
+              <strong>Order with us on WhatsApp.</strong> Review your request,
+              then send it to our team on WhatsApp. We will confirm availability,
+              delivery, and payment details with you.
+            </p>
+          </div>
+          <div className="grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_360px]">
+            <div className="space-y-6">
+              <section
+                className="panel p-5 sm:p-8"
+                aria-labelledby="delivery-heading"
+              >
+                <h2
+                  id="delivery-heading"
+                  className="flex items-center gap-3 text-lg font-bold"
                 >
-                  <div className="min-w-0">
-                    <h3 className="break-words font-semibold text-gray-800">
-                      {product.title}
-                    </h3>
-
-                    <p className="text-sm text-gray-500 mt-1">
-                      Quantity: {product.quantity}
+                  <MapPin size={21} className="text-secondary" aria-hidden="true" />
+                  Delivery details
+                </h2>
+                <p className="mt-2 text-xs text-muted">
+                  Fields marked * are required to prepare your order request.
+                </p>
+                <form
+                  id="checkout-form"
+                  onSubmit={handlePlaceOrder}
+                  onChange={clearError}
+                  noValidate
+                  className="mt-6 grid gap-5 sm:grid-cols-2"
+                >
+                  <FormField
+                    id="firstName"
+                    defaultValue={delivery.firstName ?? firstName}
+                    label="First name *"
+                    autoComplete="given-name"
+                    required
+                    maxLength={80}
+                    error={errors.firstName}
+                  />
+                  <FormField
+                    id="lastName"
+                    defaultValue={delivery.lastName ?? lastName.join(" ")}
+                    label="Last name *"
+                    autoComplete="family-name"
+                    required
+                    maxLength={80}
+                    error={errors.lastName}
+                  />
+                  <FormField
+                    id="email"
+                    defaultValue={delivery.email ?? user.email}
+                    label="Email address *"
+                    type="email"
+                    autoComplete="email"
+                    required
+                    error={errors.email}
+                  />
+                  <FormField
+                    id="phone"
+                    defaultValue={delivery.phone || ""}
+                    label="Phone number *"
+                    type="tel"
+                    autoComplete="tel"
+                    required
+                    minLength={6}
+                    maxLength={30}
+                    error={errors.phone}
+                  />
+                  <FormField
+                    id="address"
+                    defaultValue={delivery.address || ""}
+                    label="Street address *"
+                    autoComplete="street-address"
+                    required
+                    maxLength={200}
+                    className="sm:col-span-2"
+                    error={errors.address}
+                  />
+                  <FormField
+                    id="city"
+                    defaultValue={delivery.city || ""}
+                    label="City *"
+                    autoComplete="address-level2"
+                    required
+                    maxLength={80}
+                    error={errors.city}
+                  />
+                  <FormField
+                    id="postalCode"
+                    defaultValue={delivery.postalCode || ""}
+                    label="Postal code (optional)"
+                    autoComplete="postal-code"
+                    maxLength={20}
+                  />
+                  {Object.values(errors).some(Boolean) && (
+                    <p
+                      role="alert"
+                      className="text-sm text-error sm:col-span-2"
+                    >
+                      Please check the highlighted fields before continuing.
                     </p>
-                  </div>
-
-                  <span className="shrink-0 font-semibold text-gray-800">
-                    ${(product.price * product.quantity).toFixed(2)}
-                  </span>
+                  )}
+                </form>
+              </section>
+              <section
+                className="panel p-5 sm:p-8"
+                aria-labelledby="review-heading"
+              >
+                <div className="mb-4 flex items-center justify-between gap-4">
+                  <h2
+                    id="review-heading"
+                    className="flex items-center gap-3 text-lg font-bold"
+                  >
+                    <ShoppingBag
+                      size={21}
+                      className="text-secondary"
+                      aria-hidden="true"
+                    />
+                    Your items
+                  </h2>
+                  <Link to="/cart" className="text-link">
+                    Edit cart
+                  </Link>
                 </div>
-              ))}
+                <div className="divide-y divide-line">
+                  {cart.map((item) => (
+                    <div
+                      key={item.id}
+                      className="grid grid-cols-[48px_minmax(0,1fr)] items-start gap-x-3 gap-y-2 py-4 sm:grid-cols-[64px_minmax(0,1fr)_auto] sm:items-center sm:gap-4"
+                    >
+                      <img
+                        src={item.image}
+                        alt=""
+                        width="64"
+                        height="64"
+                        className="row-span-2 size-12 rounded-lg bg-canvas object-contain p-2 mix-blend-multiply sm:row-span-1 sm:size-16"
+                      />
+                      <div className="min-w-0 flex-1">
+                        <Link
+                          to={`/product/${item.id}`}
+                          className="text-sm leading-6 font-semibold hover:text-secondary-hover"
+                        >
+                          {item.title}
+                        </Link>
+                        <p className="mt-1 text-xs text-muted">
+                          Quantity: {item.quantity}
+                        </p>
+                      </div>
+                      <p className="col-start-2 text-sm font-semibold tabular-nums sm:col-start-3">
+                        {formatPrice(item.price * item.quantity)}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </section>
             </div>
-
-            {/* Price Details */}
-            <div className="mt-6 space-y-3">
-              <div className="flex justify-between text-gray-600">
-                <span>Subtotal</span>
-                <span>${subtotal.toFixed(2)}</span>
-              </div>
-
-              <div className="flex justify-between text-gray-600">
-                <span>Shipping</span>
-                <span>${shipping.toFixed(2)}</span>
-              </div>
-
-              {/* Total */}
-              <div className="flex justify-between border-t pt-4 mt-4">
-                <span className="text-xl font-bold">Total</span>
-
-                <span className="text-xl font-bold text-blue-600">
-                  ${total.toFixed(2)}
-                </span>
-              </div>
-            </div>
-
-            {/* Place Order Button */}
-            <form onSubmit={handlePlaceOrder}>
+            <OrderSummary cart={cart}>
               <button
                 type="submit"
-                className="w-full mt-6 bg-blue-500 text-white font-semibold cursor-pointer hover:bg-blue-600 rounded-xl py-4 transition duration-200 hover:scale-[1.01]"
+                form="checkout-form"
+                className="btn-primary mt-6 w-full"
               >
-                Place Order
+                Review order request
+                <ArrowRight size={16} aria-hidden="true" />
               </button>
-            </form>
-
-            <p className="text-center text-sm text-gray-400 mt-4">
-              Your order will be processed securely.
-            </p>
+              <p className="mt-3 text-center text-xs leading-5 text-muted">
+                Your order details will be prepared for WhatsApp.
+              </p>
+            </OrderSummary>
           </div>
-        </div>
+        </>
       )}
     </div>
   );
-};
-
-export default Checkout;
+}

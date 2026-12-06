@@ -1,99 +1,266 @@
-import React, { useContext, useState } from "react";
-import { Link } from "react-router-dom";
-import { Search, ShoppingCart, User } from "lucide-react";
-import { SearchContext } from "../../context/SearchContext";
+import { useContext, useEffect, useRef, useState } from "react";
+import { Link, useLocation } from "react-router-dom";
+import {
+  ArrowUpRight,
+  ChevronDown,
+  Menu,
+  ShoppingBag,
+  UserRound,
+  X,
+} from "lucide-react";
 import { CartContext } from "../../context/CartContext";
+import { AuthContext } from "../../context/AuthContext";
+import { categories, categoryUrl } from "../../utils/catalog";
+import Brand from "./Brand";
+import ProductSearch from "./ProductSearch";
 
-const Navbar = () => {
-  const logo = "/imgs/showcase/logo.png";
-  const [isOpen, setIsOpen] = useState(false);
-  const { searchTerm, setSearchTerm } = useContext(SearchContext);
+export default function Navbar() {
+  const [open, setOpen] = useState(null);
   const { cart } = useContext(CartContext);
-  const cartItemCount = cart.reduce(
-    (total, item) => total + item.quantity,
-    0,
-  );
+  const { user, logout, storageError } = useContext(AuthContext);
+  const location = useLocation();
+  const headerRef = useRef(null);
+  const accountButtonRef = useRef(null);
+  const menuButtonRef = useRef(null);
+  const categoryFromUrl = new URLSearchParams(location.search).get("category");
+  const selectedCategory = categories.includes(categoryFromUrl)
+    ? categoryFromUrl
+    : null;
+  const cartItemCount = cart.reduce((sum, item) => sum + item.quantity, 0);
 
-  const handleUser = () => {
-    setIsOpen(!isOpen);
-  };
-  return (
-    <header className="fixed top-0 left-0 right-0 z-10  bg-white shadow-lg">
-      <div className="relative border-b border-gray-100 bg-white py-2">
-        <ul className="container mx-auto flex items-center justify-between gap-3 px-4 sm:px-6 lg:px-2">
-          <div className="flex flex-wrap gap-x-3 gap-y-1 text-xs sm:gap-x-4 sm:text-sm">
-            <li>
-              <Link to="/#home">Home</Link>
-            </li>
-            <li>
-              <Link to="/#products">About</Link>
-            </li>
-            <li>
-              <Link to="/#faqs">FAQs</Link>
-            </li>
-            <li>
-              <Link to="/#contact">Contact</Link>
-            </li>
-          </div>
+  useEffect(() => {
+    const header = headerRef.current;
+    const observer = new ResizeObserver(() => {
+      document.documentElement.style.setProperty(
+        "--store-header-height",
+        `${header.getBoundingClientRect().height}px`,
+      );
+    });
+    observer.observe(header);
+    return () => {
+      observer.disconnect();
+      document.documentElement.style.removeProperty("--store-header-height");
+    };
+  }, []);
 
-          <div
-            className={`${isOpen ? "absolute right-4 top-full z-20 flex min-w-36 flex-col gap-3 rounded-lg bg-zinc-100 p-3 shadow-lg sm:right-6 lg:right-2" : "hidden"}`}
+  useEffect(() => {
+    const dismiss = (event) => {
+      if (event.type === "keydown" && event.key === "Escape" && open) {
+        (open === "account"
+          ? accountButtonRef
+          : menuButtonRef
+        ).current?.focus();
+        setOpen(null);
+      } else if (
+        event.type === "pointerdown" &&
+        !headerRef.current?.contains(event.target)
+      )
+        setOpen(null);
+    };
+    document.addEventListener("pointerdown", dismiss);
+    document.addEventListener("keydown", dismiss);
+    return () => {
+      document.removeEventListener("pointerdown", dismiss);
+      document.removeEventListener("keydown", dismiss);
+    };
+  }, [open]);
+
+  const close = () => setOpen(null);
+  const accountLinks = (
+    <>
+      {user ? (
+        <>
+          <Link
+            to="/myaccount"
+            onClick={close}
+            className="flex min-h-11 items-center rounded-lg px-3 text-sm hover:bg-surface-soft"
           >
-            <li>
-              <Link to="/signin" onClick={() => setIsOpen(false)}>
-                Sign in
-              </Link>
-            </li>
-            <hr className="border-t border-gray-400" />
-            <li>
-              <Link to="/myaccount" onClick={() => setIsOpen(false)}>
-                My Account
-              </Link>
-            </li>
-          </div>
+            My account
+          </Link>
+          <button
+            type="button"
+            onClick={() => {
+              logout();
+              close();
+            }}
+            className="flex min-h-11 items-center rounded-lg px-3 text-left text-sm hover:bg-surface-soft"
+          >
+            Sign out
+          </button>
+        </>
+      ) : (
+        <>
+          <Link
+            to="/signin"
+            onClick={close}
+            className="flex min-h-11 items-center rounded-lg px-3 text-sm hover:bg-surface-soft"
+          >
+            Sign in
+          </Link>
+          <Link
+            to="/signup"
+            onClick={close}
+            className="flex min-h-11 items-center rounded-lg px-3 text-sm hover:bg-surface-soft"
+          >
+            Create account
+          </Link>
+        </>
+      )}
+    </>
+  );
+  const navLinks = categories.map((category) => (
+    <Link
+      key={category}
+      to={categoryUrl(category)}
+      onClick={close}
+      aria-current={
+        location.pathname === "/" && selectedCategory === category
+          ? "page"
+          : undefined
+      }
+      className={`flex min-h-12 items-center border-b-2 px-1 text-sm font-medium whitespace-nowrap hover:text-secondary-hover ${location.pathname === "/" && selectedCategory === category ? "border-brand text-brand" : "border-transparent text-secondary"}`}
+    >
+      {category === "Mouse" ? "Mice" : category}
+    </Link>
+  ));
 
-          <User
-            size={30}
-            className="cursor-pointer bg-gray-300 p-1  rounded"
-            onClick={handleUser}
-          />
-        </ul>
-      </div>
-
-      <nav className="container mx-auto grid grid-cols-[1fr_auto] items-center gap-x-3 gap-y-2 px-4 py-2 sm:grid-cols-[auto_minmax(0,1fr)_auto] sm:px-6 md:py-3 lg:px-2">
-        <div className="flex items-center">
-          <Link to="/#home" className="rounded-2xl">
-            <img src={logo} alt="Logo" className="h-12 w-auto sm:h-16 md:h-20" />
+  return (
+    <header
+      ref={headerRef}
+      className="store-header sticky top-0 z-40 border-b border-line bg-surface"
+    >
+      <div className="header-notice bg-secondary text-dark-muted">
+        <div className="page-shell flex min-h-7 items-center justify-center gap-4 text-[11px] sm:min-h-8 sm:justify-between">
+          <p className="hidden sm:block">Good tech. Great possibilities.</p>
+          <Link
+            to="/#contact"
+            className="flex min-h-7 items-center gap-1.5 hover:text-inverse sm:min-h-8"
+          >
+            Visit us in Narayangarh{" "}
+            <ArrowUpRight size={12} aria-hidden="true" />
           </Link>
         </div>
-
-        <form className="relative col-span-2 row-start-2 w-full sm:col-span-1 sm:col-start-2 sm:row-start-1 sm:max-w-xl">
-          <input
-            type="text"
-            placeholder="Search Product ....."
-            value={searchTerm}
-            onChange={(e) => setSearchTerm(e.target.value)}
-            className="w-full outline-none border-2 border-gray-200 py-2 px-2"
-          />
-
-          <Search
-            size={20}
-            className="absolute right-3 top-1/2  -translate-y-1/2 text-gray-500"
-          />
-        </form>
-
-        <Link to="/cart" className="relative col-start-2 row-start-1 sm:col-start-3">
-          <ShoppingCart size={44} className="bg-gray-200 rounded-full px-3 sm:h-12 sm:w-12" />
-
-          {cartItemCount > 0 && (
-            <span className="bg-blue-400 absolute rounded-full w-6 h-6 -top-4 -right-1 text-center text-white text-md items-center">
-              {cartItemCount}
-            </span>
-          )}
-        </Link>
+      </div>
+      <div className="header-layout page-shell relative grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2 gap-y-2 py-2 sm:gap-x-6 sm:gap-y-3 sm:py-3 lg:grid-cols-[auto_minmax(0,1fr)_auto] lg:gap-x-8 lg:py-5">
+        <Brand />
+        <ProductSearch key={location.key} onSearch={close} />
+        <div className="header-actions col-start-2 row-start-1 flex items-center gap-1 sm:gap-4 lg:col-start-3">
+          <div className="header-account relative hidden sm:block">
+            <button
+              ref={accountButtonRef}
+              type="button"
+              onClick={() => setOpen(open === "account" ? null : "account")}
+              aria-expanded={open === "account"}
+              aria-controls="account-links"
+              aria-label={user ? `Account for ${user.fullName}` : "Account"}
+              className="flex min-h-11 items-center gap-2 rounded-lg px-2 text-sm text-secondary hover:bg-surface-soft"
+            >
+              <UserRound size={21} aria-hidden="true" />
+              <span className="max-w-24 truncate">
+                {user ? user.fullName.split(/\s+/)[0] : "Account"}
+              </span>
+              <ChevronDown size={13} aria-hidden="true" />
+            </button>
+            {open === "account" && (
+              <div
+                id="account-links"
+                className="panel absolute top-full right-0 z-50 mt-3 grid w-48 p-2"
+              >
+                {accountLinks}
+              </div>
+            )}
+          </div>
+          <Link
+            to="/cart"
+            onClick={close}
+            aria-label={`Shopping cart, ${cartItemCount} ${cartItemCount === 1 ? "item" : "items"}`}
+            aria-current={location.pathname === "/cart" ? "page" : undefined}
+            className="relative flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-lg px-2 text-sm text-secondary hover:bg-surface-soft"
+          >
+            <ShoppingBag size={22} aria-hidden="true" />
+            <span className="hidden lg:inline">Cart</span>
+            {cartItemCount > 0 && (
+              <span
+                className="flex min-w-5 items-center justify-center rounded-full bg-brand px-1.5 py-0.5 text-[10px] font-bold text-inverse"
+                aria-hidden="true"
+              >
+                {cartItemCount}
+              </span>
+            )}
+          </Link>
+          <button
+            ref={menuButtonRef}
+            type="button"
+            aria-label={
+              open === "mobile" ? "Close navigation" : "Open navigation"
+            }
+            aria-expanded={open === "mobile"}
+            aria-controls="mobile-navigation"
+            onClick={() => setOpen(open === "mobile" ? null : "mobile")}
+            className="icon-button lg:hidden"
+          >
+            {open === "mobile" ? <X size={23} /> : <Menu size={23} />}
+          </button>
+        </div>
+      </div>
+      <nav
+        aria-label="Main navigation"
+        className="hidden border-t border-line lg:block"
+      >
+        <div className="page-shell flex items-center gap-8">
+          <Link
+            to="/#products"
+            onClick={close}
+            aria-current={
+              location.pathname === "/" && !selectedCategory
+                ? "page"
+                : undefined
+            }
+            className={`flex min-h-12 items-center gap-2 border-b-2 pr-6 text-sm font-semibold ${location.pathname === "/" && !selectedCategory ? "border-brand text-brand" : "border-transparent text-secondary"}`}
+          >
+            Shop all
+            <ArrowUpRight size={14} aria-hidden="true" />
+          </Link>
+          {navLinks}
+          <Link
+            to="/#contact"
+            onClick={close}
+            className="ml-auto text-xs text-muted hover:text-secondary-hover"
+          >
+            Need a hand?
+          </Link>
+        </div>
       </nav>
+      {open === "mobile" && (
+        <nav
+          id="mobile-navigation"
+          aria-label="Mobile navigation"
+          className="mobile-navigation absolute right-0 left-0 overflow-y-auto overscroll-contain border-y border-line bg-surface p-4 shadow-lg lg:hidden"
+        >
+          <Link
+            to="/#products"
+            onClick={close}
+            className="flex min-h-12 items-center text-sm font-semibold text-secondary"
+          >
+            Shop all products
+          </Link>
+          {navLinks}
+          <div className="mt-2 grid grid-cols-2 gap-2 border-t border-line pt-4">
+            {accountLinks}
+            <Link className="text-link" to="/#faqs" onClick={close}>
+              FAQs
+            </Link>
+            <Link className="text-link" to="/#contact" onClick={close}>
+              Contact us
+            </Link>
+          </div>
+        </nav>
+      )}
+      {user && storageError && (
+        <p role="alert" className="page-shell py-3 text-sm text-error">
+          {storageError}
+        </p>
+      )}
     </header>
   );
-};
-
-export default Navbar;
+}

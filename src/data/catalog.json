@@ -1,0 +1,2057 @@
+{
+  "updatedAt": "2026-12-06T09:12:08.176678+00:00",
+  "currency": "USD",
+  "pricing": "USD reference prices converted from public retailer listings. Confirm final price and availability with the store.",
+  "exchangeRate": {
+    "source": "https://open.er-api.com/v6/latest/NPR",
+    "provider": "https://www.exchangerate-api.com",
+    "base": "NPR",
+    "quote": "USD",
+    "rate": 0.006713,
+    "publishedAt": "Sun, 06 Dec 2026 00:02:31 +0000"
+  },
+  "products": [
+    {
+      "id": 1,
+      "title": "ASUS Dual GeForce RTX 5060 OC 8GB",
+      "brand": "ASUS",
+      "price": 704.87,
+      "currency": "USD",
+      "category": "Graphics Cards",
+      "description": "A compact Blackwell graphics card with 8GB of GDDR7 memory, dual Axial-tech fans, and a choice of quiet or performance BIOS settings.",
+      "image": "/imgs/catalog/product-01-1.webp",
+      "images": [
+        "/imgs/catalog/product-01-1.webp",
+        "/imgs/catalog/product-01-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "GPU",
+          "value": "NVIDIA GeForce RTX 5060"
+        },
+        {
+          "label": "Memory",
+          "value": "8GB GDDR7"
+        },
+        {
+          "label": "Memory bus",
+          "value": "128-bit"
+        },
+        {
+          "label": "Interface",
+          "value": "PCI Express 5.0"
+        },
+        {
+          "label": "Outputs",
+          "value": "1 × HDMI 2.1b, 3 × DisplayPort 2.1b"
+        },
+        {
+          "label": "Recommended PSU",
+          "value": "550W"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/asus-dual-geforce-rtx-5060-8gb-gddr7-oc-edition/",
+        "productId": 13601,
+        "originalPrice": 105000.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/07/fwebp-20.webp",
+          "https://pcmodnepal.com/wp-content/uploads/2026/07/fwebp-13.webp"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "title": "MSI GeForce RTX 5060 Ti VENTUS 2X 16GB",
+      "brand": "MSI",
+      "price": 1141.21,
+      "currency": "USD",
+      "category": "Graphics Cards",
+      "description": "This dual-fan VENTUS card pairs the RTX 5060 Ti with 16GB GDDR7 memory for graphics-intensive games and creative applications.",
+      "image": "/imgs/catalog/product-02-1.webp",
+      "images": [
+        "/imgs/catalog/product-02-1.webp"
+      ],
+      "specifications": [
+        {
+          "label": "GPU",
+          "value": "NVIDIA GeForce RTX 5060 Ti"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB GDDR7"
+        },
+        {
+          "label": "Architecture",
+          "value": "NVIDIA Blackwell"
+        },
+        {
+          "label": "Memory bus",
+          "value": "128-bit"
+        },
+        {
+          "label": "Interface",
+          "value": "PCI Express 5.0"
+        },
+        {
+          "label": "Cooling",
+          "value": "VENTUS 2X dual-fan"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/msi-rtx-5060-ti-16gb-ventus-2x-price-in-nepal/",
+        "productId": 14377,
+        "originalPrice": 170000.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/09/sg-11134201-8260e-mjh223oy7ugx1c.jpg"
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "title": "PNY GeForce RTX 5070 ARGB 12GB",
+      "brand": "PNY",
+      "price": 1241.91,
+      "currency": "USD",
+      "category": "Graphics Cards",
+      "description": "An RTX 5070 graphics card combining 12GB GDDR7 memory with ARGB lighting, Blackwell architecture, and support for NVIDIA DLSS 4.",
+      "image": "/imgs/catalog/product-03-1.webp",
+      "images": [
+        "/imgs/catalog/product-03-1.webp"
+      ],
+      "specifications": [
+        {
+          "label": "GPU",
+          "value": "NVIDIA GeForce RTX 5070"
+        },
+        {
+          "label": "Memory",
+          "value": "12GB GDDR7"
+        },
+        {
+          "label": "Architecture",
+          "value": "NVIDIA Blackwell"
+        },
+        {
+          "label": "Memory bus",
+          "value": "192-bit"
+        },
+        {
+          "label": "Interface",
+          "value": "PCI Express 5.0"
+        },
+        {
+          "label": "Lighting",
+          "value": "ARGB"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/pny-rtx-5070-argb-price-in-nepal-12gb-gddr7-gaming-gpu/",
+        "productId": 14380,
+        "originalPrice": 185000.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/09/10-PNY-RTX-5070-ARGB-OC-EPIC-X-Triple-Fan-gr.png"
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "title": "XFX Swift Radeon RX 9070 XT 16GB",
+      "brand": "XFX",
+      "price": 1174.78,
+      "currency": "USD",
+      "category": "Graphics Cards",
+      "description": "The Swift cooling design brings triple-fan cooling to AMD's Radeon RX 9070 XT, with 16GB GDDR6 memory and RDNA 4 architecture.",
+      "image": "/imgs/catalog/product-04-1.webp",
+      "images": [
+        "/imgs/catalog/product-04-1.webp"
+      ],
+      "specifications": [
+        {
+          "label": "GPU",
+          "value": "AMD Radeon RX 9070 XT"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB GDDR6"
+        },
+        {
+          "label": "Architecture",
+          "value": "AMD RDNA 4"
+        },
+        {
+          "label": "Memory bus",
+          "value": "256-bit"
+        },
+        {
+          "label": "Interface",
+          "value": "PCI Express 5.0"
+        },
+        {
+          "label": "Cooling",
+          "value": "Swift triple-fan"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/xfx-rx-9070-xt-swift-16gb-price-in-nepal-gaming-gpu/",
+        "productId": 14395,
+        "originalPrice": 175000.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/09/61Ktllk8BvL._AC_SL1500_.jpg"
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "title": "Lenovo Legion 5 15IRX10 — RTX 5050",
+      "brand": "Lenovo",
+      "price": 1607.76,
+      "currency": "USD",
+      "category": "Laptops",
+      "description": "A Legion gaming laptop configured with a Core i7-13650HX processor, RTX 5050 graphics, and a 1TB SSD for games and larger projects.",
+      "image": "/imgs/catalog/product-05-1.webp",
+      "images": [
+        "/imgs/catalog/product-05-1.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Processor",
+          "value": "Intel Core i7-13650HX"
+        },
+        {
+          "label": "Graphics",
+          "value": "NVIDIA GeForce RTX 5050 8GB"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB RAM"
+        },
+        {
+          "label": "Storage",
+          "value": "1TB SSD"
+        },
+        {
+          "label": "Display",
+          "value": "15.3-inch FHD"
+        },
+        {
+          "label": "Model",
+          "value": "Legion 5 15IRX10"
+        }
+      ],
+      "source": {
+        "name": "Technoholic Nepal",
+        "url": "https://technoholicnepal.com/product/lenovo-legion-5-15irx10-intel-core-i7-13650hx-processor-16gb-ram-1tb-ssd-nvidia-geforce-rtx-5050-8gb-graphics-15-3%e2%80%b3-fhd-display/",
+        "productId": 10023,
+        "originalPrice": 239499.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://technoholicnepal.com/wp-content/uploads/2026/07/Lenovo-Legion-5-15IRX10-Gaming-Laptop.webp"
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "title": "ASUS TUF Gaming A15 FA507 — RTX 4050",
+      "brand": "ASUS",
+      "price": 1073.41,
+      "currency": "USD",
+      "category": "Laptops",
+      "description": "The TUF A15 combines a Ryzen 7 processor and RTX 4050 graphics with a 144Hz display and 1TB of solid-state storage.",
+      "image": "/imgs/catalog/product-06-1.webp",
+      "images": [
+        "/imgs/catalog/product-06-1.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Processor",
+          "value": "AMD Ryzen 7 7735HS"
+        },
+        {
+          "label": "Graphics",
+          "value": "NVIDIA GeForce RTX 4050 6GB"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB RAM"
+        },
+        {
+          "label": "Storage",
+          "value": "1TB SSD"
+        },
+        {
+          "label": "Display",
+          "value": "15.6-inch FHD, 144Hz"
+        },
+        {
+          "label": "Model",
+          "value": "TUF Gaming A15 FA507"
+        }
+      ],
+      "source": {
+        "name": "Technoholic Nepal",
+        "url": "https://technoholicnepal.com/product/asus-tuf-gaming-a15-fa507-amd-ryzen-7-7735hs-processor-16gb-ram-1tb-ssd-nvidia-rtx-4050-6gb-graphics-15-6%e2%80%b3-fhd-144hz-display/",
+        "productId": 8491,
+        "originalPrice": 159900.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://technoholicnepal.com/wp-content/uploads/2025/11/Asus-TUF-Gaming-A15.jpg"
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "title": "HP Victus 15 — Ryzen 5 / RTX 3050",
+      "brand": "HP",
+      "price": 1020.37,
+      "currency": "USD",
+      "category": "Laptops",
+      "description": "A Victus 15 gaming configuration with Ryzen 5 8645HS processing, dedicated RTX 3050 graphics, and a 15.6-inch Full HD display.",
+      "image": "/imgs/catalog/product-07-1.webp",
+      "images": [
+        "/imgs/catalog/product-07-1.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Processor",
+          "value": "AMD Ryzen 5 8645HS"
+        },
+        {
+          "label": "Graphics",
+          "value": "NVIDIA GeForce RTX 3050 6GB"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB RAM"
+        },
+        {
+          "label": "Storage",
+          "value": "512GB SSD"
+        },
+        {
+          "label": "Display",
+          "value": "15.6-inch FHD"
+        },
+        {
+          "label": "Series",
+          "value": "HP Victus 15"
+        }
+      ],
+      "source": {
+        "name": "Technoholic Nepal",
+        "url": "https://technoholicnepal.com/product/hp-victus-15-amd-ryzen-5-8645hs-processor-16gb-ram-512gb-ssd-nvidia-geforce-rtx-3050-6gb-graphics-15-6%e2%80%b3-fhd-display/",
+        "productId": 10342,
+        "originalPrice": 151999.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://technoholicnepal.com/wp-content/uploads/2026/08/onin_hp-victus-15-i5-13th-gen-rtx-3050-6gb-nepal.webp"
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "title": "Lenovo IdeaPad Slim 3 — Ryzen 5 7535HS",
+      "brand": "Lenovo",
+      "price": 926.39,
+      "currency": "USD",
+      "category": "Laptops",
+      "description": "An everyday IdeaPad with a 15.3-inch WUXGA IPS screen, 16GB memory, and a 512GB SSD for work, study, and personal projects.",
+      "image": "/imgs/catalog/product-08-1.webp",
+      "images": [
+        "/imgs/catalog/product-08-1.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Processor",
+          "value": "AMD Ryzen 5 7535HS"
+        },
+        {
+          "label": "Graphics",
+          "value": "Integrated AMD Radeon"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB RAM"
+        },
+        {
+          "label": "Storage",
+          "value": "512GB SSD"
+        },
+        {
+          "label": "Display",
+          "value": "15.3-inch WUXGA IPS"
+        },
+        {
+          "label": "Series",
+          "value": "IdeaPad Slim 3"
+        }
+      ],
+      "source": {
+        "name": "Technoholic Nepal",
+        "url": "https://technoholicnepal.com/product/lenovo-ideapad-slim-3-amd-ryzen-5-7535hs-processor-16gb-ram-512gb-ssd-amd-radeon-graphics-15-3%e2%80%b3-wuxga-ips-display/",
+        "productId": 11348,
+        "originalPrice": 138000.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://technoholicnepal.com/wp-content/uploads/2026/10/onin_lenovo-ideapad-slim-3-15arp10-ryzen-7-price-nepal-onin-infosys.webp"
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "title": "Dahua LM27-E341AY 27-inch QHD 275Hz",
+      "brand": "Dahua",
+      "price": 285.3,
+      "currency": "USD",
+      "category": "Monitors",
+      "description": "A 27-inch IPS gaming display with QHD resolution, a 275Hz maximum refresh rate, and an adjustable stand for your desktop setup.",
+      "image": "/imgs/catalog/product-09-1.webp",
+      "images": [
+        "/imgs/catalog/product-09-1.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Screen size",
+          "value": "27 inches"
+        },
+        {
+          "label": "Resolution",
+          "value": "2560 × 1440 QHD"
+        },
+        {
+          "label": "Panel",
+          "value": "IPS"
+        },
+        {
+          "label": "Refresh rate",
+          "value": "Up to 275Hz"
+        },
+        {
+          "label": "Response time",
+          "value": "0.5ms OD"
+        },
+        {
+          "label": "HDR",
+          "value": "HDR10"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/dahua-lm27-e341ay-gaming-monitor/",
+        "productId": 15512,
+        "originalPrice": 42500.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/12/Add-a-heading-3-1.png"
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "title": "Samsung Odyssey G5 G55C 27-inch QHD",
+      "brand": "Samsung",
+      "price": 234.96,
+      "currency": "USD",
+      "category": "Monitors",
+      "description": "A curved 27-inch Odyssey monitor with a 1000R VA panel, QHD resolution, and a 165Hz refresh rate for gaming and entertainment.",
+      "image": "/imgs/catalog/product-10-1.webp",
+      "images": [
+        "/imgs/catalog/product-10-1.webp",
+        "/imgs/catalog/product-10-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Screen size",
+          "value": "27 inches"
+        },
+        {
+          "label": "Resolution",
+          "value": "2560 × 1440 QHD"
+        },
+        {
+          "label": "Panel",
+          "value": "VA, 1000R curved"
+        },
+        {
+          "label": "Refresh rate",
+          "value": "165Hz"
+        },
+        {
+          "label": "Response time",
+          "value": "1ms MPRT"
+        },
+        {
+          "label": "Adaptive sync",
+          "value": "AMD FreeSync"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/samsung-odyssey-g5-g55c-27-qhd-165hz-curved-gaming-monitor/",
+        "productId": 15263,
+        "originalPrice": 35000.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/11/africa-en-odyssey-g5-g55c-ls27cg554euxen-550207015.avif",
+          "https://pcmodnepal.com/wp-content/uploads/2026/11/africa-en-odyssey-g5-g55c-ls27cg554euxen-550206982.avif"
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "title": "MSI MAG 274QPF X32 27-inch QHD 320Hz",
+      "brand": "MSI",
+      "price": 339.01,
+      "currency": "USD",
+      "category": "Monitors",
+      "description": "A Rapid IPS gaming monitor combining 27-inch QHD resolution with a 320Hz refresh rate and HDMI and DisplayPort connections.",
+      "image": "/imgs/catalog/product-11-1.webp",
+      "images": [
+        "/imgs/catalog/product-11-1.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Screen size",
+          "value": "27 inches"
+        },
+        {
+          "label": "Resolution",
+          "value": "2560 × 1440 QHD"
+        },
+        {
+          "label": "Panel",
+          "value": "Rapid IPS"
+        },
+        {
+          "label": "Refresh rate",
+          "value": "320Hz"
+        },
+        {
+          "label": "Adaptive sync",
+          "value": "Adaptive-Sync"
+        },
+        {
+          "label": "Connections",
+          "value": "HDMI, DisplayPort"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/msi-mag-274qpf-x32-27%e2%80%b3-qhd-320hz-gaming-monitor/",
+        "productId": 14425,
+        "originalPrice": 50500.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/09/400-1.png"
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "title": "ASUS TUF Gaming VG27AQ5A",
+      "brand": "ASUS",
+      "price": 268.52,
+      "currency": "USD",
+      "category": "Monitors",
+      "description": "A QHD IPS display with a 210Hz refresh rate, FreeSync Premium support, and VESA mounting for a configurable gaming workstation.",
+      "image": "/imgs/catalog/product-12-1.webp",
+      "images": [
+        "/imgs/catalog/product-12-1.webp",
+        "/imgs/catalog/product-12-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Resolution",
+          "value": "2560 × 1440 QHD"
+        },
+        {
+          "label": "Panel",
+          "value": "IPS"
+        },
+        {
+          "label": "Refresh rate",
+          "value": "210Hz"
+        },
+        {
+          "label": "Response time",
+          "value": "0.3ms"
+        },
+        {
+          "label": "Connections",
+          "value": "HDMI 2.0, DisplayPort 1.4"
+        },
+        {
+          "label": "VESA mount",
+          "value": "100 × 100mm"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/asus-tuf-vg27aq5a/",
+        "productId": 12844,
+        "originalPrice": 40000.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/06/698645_900449_01_front_zoom.jpg",
+          "https://pcmodnepal.com/wp-content/uploads/2026/06/698645_900449_02_front_zoom.jpg"
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "title": "Logitech G502 X Wired",
+      "brand": "Logitech",
+      "price": 100.7,
+      "currency": "USD",
+      "category": "Mouse",
+      "description": "A wired G502 X with a HERO 25K sensor, LIGHTFORCE switches, 13 programmable controls, and a dual-mode scroll wheel.",
+      "image": "/imgs/catalog/product-13-1.webp",
+      "images": [
+        "/imgs/catalog/product-13-1.webp",
+        "/imgs/catalog/product-13-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Sensor",
+          "value": "HERO 25K optical"
+        },
+        {
+          "label": "Sensitivity",
+          "value": "100–25,600 DPI"
+        },
+        {
+          "label": "Connection",
+          "value": "Wired USB"
+        },
+        {
+          "label": "Weight",
+          "value": "89g"
+        },
+        {
+          "label": "Programmable controls",
+          "value": "13"
+        },
+        {
+          "label": "Switches",
+          "value": "LIGHTFORCE hybrid optical-mechanical"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/logitech-g502-x-wired-gaming-mouse/",
+        "productId": 15348,
+        "originalPrice": 15000.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/11/g502x-corded-gallery-1-black.webp",
+          "https://pcmodnepal.com/wp-content/uploads/2026/11/g502x-corded-gallery-3-black.webp"
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "title": "Razer DeathAdder V4 Pro",
+      "brand": "Razer",
+      "price": 234.96,
+      "currency": "USD",
+      "category": "Mouse",
+      "description": "A wireless ergonomic esports mouse with Razer's Focus Pro 45K sensor, optical switches, and support for polling rates up to 8,000Hz.",
+      "image": "/imgs/catalog/product-14-1.webp",
+      "images": [
+        "/imgs/catalog/product-14-1.webp",
+        "/imgs/catalog/product-14-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Sensor",
+          "value": "Focus Pro 45K Gen-2"
+        },
+        {
+          "label": "Sensitivity",
+          "value": "Up to 45,000 DPI"
+        },
+        {
+          "label": "Polling rate",
+          "value": "Up to 8,000Hz"
+        },
+        {
+          "label": "Connectivity",
+          "value": "HyperSpeed Wireless Gen-2, USB"
+        },
+        {
+          "label": "Weight",
+          "value": "56g black / 57g white"
+        },
+        {
+          "label": "Programmable buttons",
+          "value": "6"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/razer-deathadder-v4-pro/",
+        "productId": 14774,
+        "originalPrice": 35000.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/10/unnamed_101de04f-8640-4d31-a90d-95309833b5aa.webp",
+          "https://pcmodnepal.com/wp-content/uploads/2026/10/razer-da-v4-pro-8.webp"
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "title": "Logitech MX Master 4",
+      "brand": "Logitech",
+      "price": 164.47,
+      "currency": "USD",
+      "category": "Mouse",
+      "description": "A productivity mouse with Darkfield tracking, MagSpeed scrolling, a horizontal thumb wheel, and haptic feedback for supported customization features.",
+      "image": "/imgs/catalog/product-15-1.webp",
+      "images": [
+        "/imgs/catalog/product-15-1.webp",
+        "/imgs/catalog/product-15-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Sensor",
+          "value": "Darkfield high precision"
+        },
+        {
+          "label": "Sensitivity",
+          "value": "200–8,000 DPI"
+        },
+        {
+          "label": "Buttons",
+          "value": "8"
+        },
+        {
+          "label": "Scrolling",
+          "value": "MagSpeed and horizontal thumb wheel"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Bluetooth LE, Logi Bolt"
+        },
+        {
+          "label": "Battery",
+          "value": "650mAh rechargeable"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/logitech-mx-master-4/",
+        "productId": 12662,
+        "originalPrice": 24500.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/06/mx-master-4-graphite-top-angle-gallery-1-1.webp",
+          "https://pcmodnepal.com/wp-content/uploads/2026/06/mx-master-4-pale-grey-top-angle-gallery-1-1.webp"
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "title": "VXE R1 Pro Max",
+      "brand": "VXE",
+      "price": 53.7,
+      "currency": "USD",
+      "category": "Mouse",
+      "description": "A lightweight symmetrical wireless mouse with a PAW3395 sensor, a 500mAh battery, and support for polling rates up to 4,000Hz.",
+      "image": "/imgs/catalog/product-16-1.webp",
+      "images": [
+        "/imgs/catalog/product-16-1.webp",
+        "/imgs/catalog/product-16-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Sensor",
+          "value": "PixArt PAW3395"
+        },
+        {
+          "label": "Sensitivity",
+          "value": "Up to 26,000 DPI"
+        },
+        {
+          "label": "Polling rate",
+          "value": "Up to 4,000Hz"
+        },
+        {
+          "label": "Connectivity",
+          "value": "2.4GHz wireless, USB-C"
+        },
+        {
+          "label": "Weight",
+          "value": "54g"
+        },
+        {
+          "label": "Battery",
+          "value": "500mAh"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/vxe-r1-pro-max/",
+        "productId": 14446,
+        "originalPrice": 8000.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/09/R1_Black.webp",
+          "https://pcmodnepal.com/wp-content/uploads/2026/09/R1_White.webp"
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "title": "HAVIT Astralforce-3",
+      "brand": "HAVIT",
+      "price": 117.48,
+      "currency": "USD",
+      "category": "Keyboards",
+      "description": "A compact 94-key mechanical keyboard with hot-swappable switches, a smart display, per-key RGB, and three connection modes.",
+      "image": "/imgs/catalog/product-17-1.webp",
+      "images": [
+        "/imgs/catalog/product-17-1.webp",
+        "/imgs/catalog/product-17-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Layout",
+          "value": "94-key compact"
+        },
+        {
+          "label": "Switches",
+          "value": "Hot-swappable mechanical"
+        },
+        {
+          "label": "Connectivity",
+          "value": "USB-C, Bluetooth 5.0, 2.4GHz"
+        },
+        {
+          "label": "Mount",
+          "value": "Gasket"
+        },
+        {
+          "label": "Lighting",
+          "value": "Per-key RGB"
+        },
+        {
+          "label": "Battery",
+          "value": "3750mAh"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/havit-astralforce-3-keyboard/",
+        "productId": 15411,
+        "originalPrice": 17500.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/11/havit-astralforce-3-tri-mode-wireless-mechanical-keyboardhavit-business-7299466_1024x1024_crop_center.webp",
+          "https://pcmodnepal.com/wp-content/uploads/2026/11/havit-astralforce-3-tri-mode-wireless-mechanical-keyboardhavit-business-7404497_1024x1024_crop_center.webp"
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "title": "AJAZZ AK35I V4 QMK",
+      "brand": "AJAZZ",
+      "price": 97.34,
+      "currency": "USD",
+      "category": "Keyboards",
+      "description": "A full-size mechanical keyboard with QMK/VIA support, a TFT display, a volume knob, and a 10,000mAh battery for wireless use.",
+      "image": "/imgs/catalog/product-18-1.webp",
+      "images": [
+        "/imgs/catalog/product-18-1.webp",
+        "/imgs/catalog/product-18-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Layout",
+          "value": "104-key full-size"
+        },
+        {
+          "label": "Switches",
+          "value": "Hot-swappable Avocado"
+        },
+        {
+          "label": "Connectivity",
+          "value": "USB-C, Bluetooth, 2.4GHz"
+        },
+        {
+          "label": "Firmware",
+          "value": "QMK / VIA"
+        },
+        {
+          "label": "Display",
+          "value": "1.14-inch TFT"
+        },
+        {
+          "label": "Battery",
+          "value": "10,000mAh"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/ajazz-ak35i-v4-qmk/",
+        "productId": 13899,
+        "originalPrice": 14500.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/08/SKU_58aa3147-d597-4709-a82e-591fc522c1c3.webp",
+          "https://pcmodnepal.com/wp-content/uploads/2026/08/5_d7b9f6a2-f5b2-4aa8-92f9-6bf0b5d68f36.webp"
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "title": "AULA F98 Reaper Switch",
+      "brand": "AULA",
+      "price": 50.35,
+      "currency": "USD",
+      "category": "Keyboards",
+      "description": "A 98-key mechanical keyboard with Reaper switches, tri-mode connectivity, RGB lighting, and a rechargeable 4000mAh battery.",
+      "image": "/imgs/catalog/product-19-1.webp",
+      "images": [
+        "/imgs/catalog/product-19-1.webp",
+        "/imgs/catalog/product-19-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Layout",
+          "value": "98-key compact"
+        },
+        {
+          "label": "Switches",
+          "value": "Reaper mechanical"
+        },
+        {
+          "label": "Connectivity",
+          "value": "USB-C, Bluetooth, 2.4GHz"
+        },
+        {
+          "label": "Lighting",
+          "value": "RGB"
+        },
+        {
+          "label": "Battery",
+          "value": "4000mAh"
+        },
+        {
+          "label": "Key rollover",
+          "value": "Full N-key rollover"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/aula-f98-reaper-switch/",
+        "productId": 11124,
+        "originalPrice": 7500.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/02/Sf74f135d9b6f49a18e92a07a8e9de273V.jpg_960x960q75.jpg_-1.png",
+          "https://pcmodnepal.com/wp-content/uploads/2026/02/S108f54aa2bb74a2792206122a21af4c0H.jpg_960x960q75.jpg_-1.png"
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "title": "Dareu Z82 Aqua Switch",
+      "brand": "Dareu",
+      "price": 50.35,
+      "currency": "USD",
+      "category": "Keyboards",
+      "description": "An 82-key keyboard with Aqua mechanical switches, PBT keycaps, a multimedia knob, and wired, Bluetooth, or 2.4GHz connections.",
+      "image": "/imgs/catalog/product-20-1.webp",
+      "images": [
+        "/imgs/catalog/product-20-1.webp",
+        "/imgs/catalog/product-20-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Layout",
+          "value": "75%, 82 keys"
+        },
+        {
+          "label": "Switches",
+          "value": "Aqua mechanical"
+        },
+        {
+          "label": "Connectivity",
+          "value": "USB-C, Bluetooth, 2.4GHz"
+        },
+        {
+          "label": "Keycaps",
+          "value": "PBT"
+        },
+        {
+          "label": "Lighting",
+          "value": "White LED"
+        },
+        {
+          "label": "Battery",
+          "value": "2000mAh"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/dareu-z82-aqua-switch/",
+        "productId": 8550,
+        "originalPrice": 7500.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/01/DAREUA82_Z82CubeSugarSeries82-KeyErgonomicTri-ModeBacklitMechanicalKeyboardft.SkyV2_KailhSilentSwitches_PBTRoundedKeycaps_SiliconeCatClawRotaryButton21_720x-1.png",
+          "https://pcmodnepal.com/wp-content/uploads/2026/01/DAREUA82_Z82CubeSugarSeries82-KeyErgonomicTri-ModeBacklitMechanicalKeyboardft.SkyV2_KailhSilentSwitches_PBTRoundedKeycaps_SiliconeCatClawRotaryButton27_1800x1800-1.png"
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "title": "GIGABYTE AORUS MASTER GeForce RTX 5070 Ti 16GB",
+      "brand": "GIGABYTE",
+      "price": 1946.77,
+      "currency": "USD",
+      "category": "Graphics Cards",
+      "description": "An AORUS MASTER graphics card with 16GB GDDR7 memory, triple-fan cooling, and RGB lighting for a performance-focused desktop build.",
+      "image": "/imgs/catalog/product-21-1.webp",
+      "images": [
+        "/imgs/catalog/product-21-1.webp"
+      ],
+      "specifications": [
+        {
+          "label": "GPU",
+          "value": "NVIDIA GeForce RTX 5070 Ti"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB GDDR7"
+        },
+        {
+          "label": "Architecture",
+          "value": "NVIDIA Blackwell"
+        },
+        {
+          "label": "Memory bus",
+          "value": "256-bit"
+        },
+        {
+          "label": "Cooling",
+          "value": "AORUS MASTER triple-fan"
+        },
+        {
+          "label": "Lighting",
+          "value": "RGB"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/gigabyte-rtx-5070-ti-aorus-master-16gb-price-in-nepal/",
+        "productId": 14401,
+        "originalPrice": 290000.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/09/OIP.Iq2QTx8wmJHl4hxP29TqfwHaFj.jpg"
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "title": "GIGABYTE GeForce RTX 5080 WINDFORCE OC 16GB",
+      "brand": "GIGABYTE",
+      "price": 2248.86,
+      "currency": "USD",
+      "category": "Graphics Cards",
+      "description": "This RTX 5080 pairs a 256-bit GDDR7 memory interface with WINDFORCE cooling and dual BIOS modes in an NVIDIA SFF-ready design.",
+      "image": "/imgs/catalog/product-22-1.webp",
+      "images": [
+        "/imgs/catalog/product-22-1.webp",
+        "/imgs/catalog/product-22-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "GPU",
+          "value": "NVIDIA GeForce RTX 5080"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB GDDR7"
+        },
+        {
+          "label": "Memory bus",
+          "value": "256-bit"
+        },
+        {
+          "label": "Cooling",
+          "value": "WINDFORCE"
+        },
+        {
+          "label": "BIOS",
+          "value": "Performance / Silent"
+        },
+        {
+          "label": "Design",
+          "value": "NVIDIA SFF-ready"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/gigabyte-geforce-rtx-5080-windforce-oc-16gb/",
+        "productId": 13222,
+        "originalPrice": 335000.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/06/71sT13DYa9L._AC_SL1500_.jpg",
+          "https://pcmodnepal.com/wp-content/uploads/2026/06/51oX3kNYNwL._AC_SL1251_.jpg"
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "title": "Intel Arc B580 Photon 12G OC",
+      "brand": "Intel",
+      "price": 436.35,
+      "currency": "USD",
+      "category": "Graphics Cards",
+      "description": "A factory-overclocked Arc B580 with 12GB GDDR6 memory, 20 Xe cores, and HDMI 2.1 and DisplayPort 2.1 display connections.",
+      "image": "/imgs/catalog/product-23-1.webp",
+      "images": [
+        "/imgs/catalog/product-23-1.webp"
+      ],
+      "specifications": [
+        {
+          "label": "GPU",
+          "value": "Intel Arc B580"
+        },
+        {
+          "label": "Memory",
+          "value": "12GB GDDR6"
+        },
+        {
+          "label": "Xe cores",
+          "value": "20"
+        },
+        {
+          "label": "Core frequency",
+          "value": "2850MHz"
+        },
+        {
+          "label": "Memory bandwidth",
+          "value": "456GB/s"
+        },
+        {
+          "label": "Outputs",
+          "value": "1 × HDMI 2.1, 3 × DisplayPort 2.1"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/intel-arc-b580-asrock-12g-black-graphics-card/",
+        "productId": 6441,
+        "originalPrice": 65000.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2025/01/Intel-Arc-B580-Challenger-12GB-OCM1-1.png"
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "title": "GIGABYTE GeForce RTX 5050 WINDFORCE 8GB",
+      "brand": "GIGABYTE",
+      "price": 573.96,
+      "currency": "USD",
+      "category": "Graphics Cards",
+      "description": "An entry-level Blackwell graphics card with 8GB GDDR6 memory, WINDFORCE dual-fan cooling, and support for DLSS 4 and ray tracing.",
+      "image": "/imgs/catalog/product-24-1.webp",
+      "images": [
+        "/imgs/catalog/product-24-1.webp"
+      ],
+      "specifications": [
+        {
+          "label": "GPU",
+          "value": "NVIDIA GeForce RTX 5050"
+        },
+        {
+          "label": "Memory",
+          "value": "8GB GDDR6"
+        },
+        {
+          "label": "Architecture",
+          "value": "NVIDIA Blackwell"
+        },
+        {
+          "label": "Memory bus",
+          "value": "128-bit"
+        },
+        {
+          "label": "Cooling",
+          "value": "WINDFORCE dual-fan"
+        },
+        {
+          "label": "Upscaling",
+          "value": "NVIDIA DLSS 4"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/gigabyte-rtx-5050-windforce-price-in-nepal-8gb-gpu/",
+        "productId": 14359,
+        "originalPrice": 85500.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/09/1-8-1.webp"
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "title": "Acer Nitro V 16 AI — RTX 5050",
+      "brand": "Acer",
+      "price": 872.68,
+      "currency": "USD",
+      "category": "Laptops",
+      "description": "A 16-inch Nitro gaming laptop with a Ryzen 5 240 processor, RTX 5050 graphics, and a 180Hz WUXGA IPS display.",
+      "image": "/imgs/catalog/product-25-1.webp",
+      "images": [
+        "/imgs/catalog/product-25-1.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Processor",
+          "value": "AMD Ryzen 5 240"
+        },
+        {
+          "label": "Graphics",
+          "value": "NVIDIA GeForce RTX 5050 8GB"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB RAM"
+        },
+        {
+          "label": "Storage",
+          "value": "512GB SSD"
+        },
+        {
+          "label": "Display",
+          "value": "16-inch WUXGA IPS, 180Hz"
+        },
+        {
+          "label": "Keyboard",
+          "value": "Backlit"
+        }
+      ],
+      "source": {
+        "name": "Technoholic Nepal",
+        "url": "https://technoholicnepal.com/product/acer-nitro-v-16-ai-2025-amd-ryzen-5-240-processor-16gb-ram-512gb-ssd-nvidia-geforce-rtx-5050-8gb-graphics-backlit-keyboard-16%e2%80%b3-wuxga-fhd-180hz-ips-display/",
+        "productId": 8973,
+        "originalPrice": 129999.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://technoholicnepal.com/wp-content/uploads/2026/01/acer-nitro-v-16-ai-amd-ryzen-5-front-view-1024x1024-1.webp"
+        ]
+      }
+    },
+    {
+      "id": 26,
+      "title": "Dell Inspiron 14 7440 2-in-1 — Core 5",
+      "brand": "Dell",
+      "price": 939.82,
+      "currency": "USD",
+      "category": "Laptops",
+      "description": "A convertible Inspiron with a 14-inch touch display, Core 5 120U processing, and 1TB storage for work and flexible everyday use.",
+      "image": "/imgs/catalog/product-26-1.webp",
+      "images": [
+        "/imgs/catalog/product-26-1.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Processor",
+          "value": "Intel Core 5 120U"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB RAM"
+        },
+        {
+          "label": "Storage",
+          "value": "1TB SSD"
+        },
+        {
+          "label": "Display",
+          "value": "14-inch touch"
+        },
+        {
+          "label": "Design",
+          "value": "360-degree convertible"
+        },
+        {
+          "label": "Model",
+          "value": "Inspiron 14 7440"
+        }
+      ],
+      "source": {
+        "name": "Technoholic Nepal",
+        "url": "https://technoholicnepal.com/product/dell-inspiron-14-7440-intel-core-5-14th-gen-120u-series-1-processor-16gb-ram-1tb-ssd-14-x360-touch-display/",
+        "productId": 10351,
+        "originalPrice": 140000.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://technoholicnepal.com/wp-content/uploads/2026/08/dell-inspiron-14-core-5-14th-gen-in-nepal-front-side.jpg"
+        ]
+      }
+    },
+    {
+      "id": 27,
+      "title": "Dell Pro 14 Plus — Ryzen 5 Pro 230",
+      "brand": "Dell",
+      "price": 738.42,
+      "currency": "USD",
+      "category": "Laptops",
+      "description": "A business-focused 14-inch laptop with Ryzen 5 Pro processing, Radeon 760M graphics, modern wireless connectivity, and Windows 11 Pro.",
+      "image": "/imgs/catalog/product-27-1.webp",
+      "images": [
+        "/imgs/catalog/product-27-1.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Processor",
+          "value": "AMD Ryzen 5 Pro 230"
+        },
+        {
+          "label": "Graphics",
+          "value": "AMD Radeon 760M"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB RAM"
+        },
+        {
+          "label": "Storage",
+          "value": "512GB SSD"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi 7, Bluetooth 5.4"
+        },
+        {
+          "label": "Operating system",
+          "value": "Windows 11 Pro"
+        }
+      ],
+      "source": {
+        "name": "Technoholic Nepal",
+        "url": "https://technoholicnepal.com/product/dell-pro-14-plus-amd-ryzen-5-pro-230-processor-16gb-ram-512gb-ssd-storage-14-ips-display-amd-radeon-760m-graphics-card-wi-fi-7-bt-5-4-backlit-keyboard-windows-11-pro/",
+        "productId": 8968,
+        "originalPrice": 109999.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://technoholicnepal.com/wp-content/uploads/2026/01/dell-pro-14-plus-price-in-nepal.webp"
+        ]
+      }
+    },
+    {
+      "id": 28,
+      "title": "Acer Aspire 14 AI — Core Ultra 7 256V",
+      "brand": "Acer",
+      "price": 1107.64,
+      "currency": "USD",
+      "category": "Laptops",
+      "description": "An Aspire AI ultrabook with a Core Ultra 7 256V processor, Intel Arc 140V graphics, a 14-inch IPS display, and 1TB SSD.",
+      "image": "/imgs/catalog/product-28-1.webp",
+      "images": [
+        "/imgs/catalog/product-28-1.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Processor",
+          "value": "Intel Core Ultra 7 256V"
+        },
+        {
+          "label": "Graphics",
+          "value": "Intel Arc 140V"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB RAM"
+        },
+        {
+          "label": "Storage",
+          "value": "1TB SSD"
+        },
+        {
+          "label": "Display",
+          "value": "14-inch WUXGA IPS"
+        },
+        {
+          "label": "Resolution",
+          "value": "1920 × 1200"
+        }
+      ],
+      "source": {
+        "name": "Technoholic Nepal",
+        "url": "https://technoholicnepal.com/product/acer-aspire-14-ai-ultrabook-intel-core-ultra-7-256v-series-2-processor-16gb-ram-1tb-ssd-storage-14-wuxga-1920-x-1200-ips-lcd-display-intel-arc-140v-graphics/",
+        "productId": 10605,
+        "originalPrice": 164999.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://technoholicnepal.com/wp-content/uploads/2026/09/acer-aspire-al14-52mt-701k-price-in-nepal.webp"
+        ]
+      }
+    },
+    {
+      "id": 29,
+      "title": "GIGABYTE MO27Q28G 27-inch OLED 280Hz",
+      "brand": "GIGABYTE",
+      "price": 872.69,
+      "currency": "USD",
+      "category": "Monitors",
+      "description": "A 27-inch QHD OLED monitor with a 280Hz refresh rate, 0.03ms response time, USB-C connectivity, and a built-in USB hub.",
+      "image": "/imgs/catalog/product-29-1.webp",
+      "images": [
+        "/imgs/catalog/product-29-1.webp",
+        "/imgs/catalog/product-29-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Screen size",
+          "value": "27 inches"
+        },
+        {
+          "label": "Resolution",
+          "value": "2560 × 1440 QHD"
+        },
+        {
+          "label": "Panel",
+          "value": "OLED"
+        },
+        {
+          "label": "Refresh rate",
+          "value": "280Hz"
+        },
+        {
+          "label": "Response time",
+          "value": "0.03ms"
+        },
+        {
+          "label": "Connectivity",
+          "value": "HDMI 2.1, DisplayPort 1.4, USB-C"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/gigabyte-mo27q28g/",
+        "productId": 12796,
+        "originalPrice": 130000.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/06/670.webp",
+          "https://pcmodnepal.com/wp-content/uploads/2026/06/670-1.webp"
+        ]
+      }
+    },
+    {
+      "id": 30,
+      "title": "Dell UltraSharp U2723QE 27-inch 4K USB-C",
+      "brand": "Dell",
+      "price": 772.0,
+      "currency": "USD",
+      "category": "Monitors",
+      "description": "A 27-inch 4K professional monitor with an IPS Black panel, a USB-C hub with 90W power delivery, and an adjustable stand.",
+      "image": "/imgs/catalog/product-30-1.webp",
+      "images": [
+        "/imgs/catalog/product-30-1.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Screen size",
+          "value": "27 inches"
+        },
+        {
+          "label": "Resolution",
+          "value": "3840 ? 2160 UHD"
+        },
+        {
+          "label": "Panel",
+          "value": "IPS Black"
+        },
+        {
+          "label": "Color gamut",
+          "value": "98% DCI-P3"
+        },
+        {
+          "label": "USB-C charging",
+          "value": "90W power delivery"
+        },
+        {
+          "label": "Connections",
+          "value": "USB-C, HDMI, DisplayPort, RJ-45 Ethernet"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/dell-ultrasharp-u2723qe-27%e2%80%b3-4k-usb%e2%80%91c-hub-monitor/",
+        "productId": 7857,
+        "originalPrice": 115000.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2025/11/566625671_1800330224207505_4962689520198207040_n.png"
+        ]
+      }
+    },
+    {
+      "id": 31,
+      "title": "AOC 25G4S 24.5-inch Fast IPS 310Hz",
+      "brand": "AOC",
+      "price": 214.82,
+      "currency": "USD",
+      "category": "Monitors",
+      "description": "A 24.5-inch Full HD esports display with a Fast IPS panel, a height-adjustable stand, and refresh rates up to 310Hz over DisplayPort.",
+      "image": "/imgs/catalog/product-31-1.webp",
+      "images": [
+        "/imgs/catalog/product-31-1.webp",
+        "/imgs/catalog/product-31-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Screen size",
+          "value": "24.5 inches"
+        },
+        {
+          "label": "Resolution",
+          "value": "1920 ? 1080 FHD"
+        },
+        {
+          "label": "Panel",
+          "value": "Fast IPS"
+        },
+        {
+          "label": "Refresh rate",
+          "value": "Up to 310Hz OC over DisplayPort"
+        },
+        {
+          "label": "Response time",
+          "value": "0.3ms MPRT / 1ms GtG"
+        },
+        {
+          "label": "Connections",
+          "value": "2 ? HDMI 2.0, 1 ? DisplayPort 1.4"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/aoc-25g4s-esports-gaming-monitor/",
+        "productId": 7821,
+        "originalPrice": 32000.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2025/10/25G4S-thumb.jpg",
+          "https://pcmodnepal.com/wp-content/uploads/2025/10/25G4S_F.png"
+        ]
+      }
+    },
+    {
+      "id": 32,
+      "title": "Huntkey G2456 23.8-inch FHD 180Hz",
+      "brand": "Huntkey",
+      "price": 134.26,
+      "currency": "USD",
+      "category": "Monitors",
+      "description": "A compact Full HD IPS monitor with a 180Hz refresh rate, FreeSync, and HDMI and DisplayPort inputs for a smaller gaming desk.",
+      "image": "/imgs/catalog/product-32-1.webp",
+      "images": [
+        "/imgs/catalog/product-32-1.webp",
+        "/imgs/catalog/product-32-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Screen size",
+          "value": "23.8 inches"
+        },
+        {
+          "label": "Resolution",
+          "value": "1920 × 1080 FHD"
+        },
+        {
+          "label": "Panel",
+          "value": "IPS"
+        },
+        {
+          "label": "Refresh rate",
+          "value": "180Hz"
+        },
+        {
+          "label": "Response time",
+          "value": "1ms"
+        },
+        {
+          "label": "Connections",
+          "value": "HDMI, DisplayPort 1.4, audio out"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/huntkey-g2456-24-180hz-ips-gaming-monitor/",
+        "productId": 15313,
+        "originalPrice": 20000.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/11/20260701093100_a14e25f51a3248ef8b567d9764ad5053.jpg",
+          "https://pcmodnepal.com/wp-content/uploads/2026/11/20260701093103_30bb9a4bd5fe453680626dc940250c12.jpg"
+        ]
+      }
+    },
+    {
+      "id": 33,
+      "title": "Redragon K1NG M916 LIT",
+      "brand": "Redragon",
+      "price": 17.45,
+      "currency": "USD",
+      "category": "Mouse",
+      "description": "A 49g tri-mode mouse with a PAW8925 sensor, five programmable buttons, and a 1,000Hz polling rate for a compact gaming setup.",
+      "image": "/imgs/catalog/product-33-1.webp",
+      "images": [
+        "/imgs/catalog/product-33-1.webp",
+        "/imgs/catalog/product-33-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Sensor",
+          "value": "PixArt PAW8925"
+        },
+        {
+          "label": "Sensitivity",
+          "value": "Up to 26,000 DPI"
+        },
+        {
+          "label": "Polling rate",
+          "value": "1,000Hz"
+        },
+        {
+          "label": "Connectivity",
+          "value": "2.4GHz, Bluetooth, USB-C"
+        },
+        {
+          "label": "Weight",
+          "value": "Approximately 49g"
+        },
+        {
+          "label": "Programmable buttons",
+          "value": "5"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/redragon-k1ng-m916-lit-mouse/",
+        "productId": 15454,
+        "originalPrice": 2600.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/11/RedragonM916PRO3-ModeWirelessGamingMouse_2.webp",
+          "https://pcmodnepal.com/wp-content/uploads/2026/11/RedragonK1NGM916LIT1KHz3-ModeWirelessGamingMouse_5.webp"
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "title": "AJAZZ AJ159 V2 MC",
+      "brand": "AJAZZ",
+      "price": 30.21,
+      "currency": "USD",
+      "category": "Mouse",
+      "description": "A tri-mode gaming mouse with a PAW3311 sensor and a hot-swappable 300mAh battery, available with programmable button controls.",
+      "image": "/imgs/catalog/product-34-1.webp",
+      "images": [
+        "/imgs/catalog/product-34-1.webp",
+        "/imgs/catalog/product-34-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Sensor",
+          "value": "PixArt PAW3311"
+        },
+        {
+          "label": "Sensitivity",
+          "value": "Up to 24,000 DPI"
+        },
+        {
+          "label": "Polling rate",
+          "value": "Up to 1,000Hz"
+        },
+        {
+          "label": "Connectivity",
+          "value": "2.4GHz, Bluetooth, USB-C"
+        },
+        {
+          "label": "Weight",
+          "value": "Approximately 54g"
+        },
+        {
+          "label": "Battery",
+          "value": "300mAh hot-swappable"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/ajazz-aj159-v2-mc/",
+        "productId": 13973,
+        "originalPrice": 4500.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/08/01_94e311b4-9a4b-4367-bd52-fe55d5131c82.webp",
+          "https://pcmodnepal.com/wp-content/uploads/2026/08/2_9d97c49c-a117-4f10-96cf-b89d6120a5dc.webp"
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "title": "ATK Blazing Sky F1 V2 Extreme 2.0",
+      "brand": "ATK",
+      "price": 97.34,
+      "currency": "USD",
+      "category": "Mouse",
+      "description": "A compact wireless gaming mouse with a PAW3950 Ultra sensor, Omron optical switches, and an included GEM 8K receiver.",
+      "image": "/imgs/catalog/product-35-1.webp",
+      "images": [
+        "/imgs/catalog/product-35-1.webp",
+        "/imgs/catalog/product-35-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Sensor",
+          "value": "PixArt PAW3950 Ultra"
+        },
+        {
+          "label": "Sensitivity",
+          "value": "10–42,000 DPI"
+        },
+        {
+          "label": "Polling rate",
+          "value": "Up to 8,000Hz"
+        },
+        {
+          "label": "Connectivity",
+          "value": "2.4GHz wireless, wired"
+        },
+        {
+          "label": "Weight",
+          "value": "38 ± 2g"
+        },
+        {
+          "label": "Battery",
+          "value": "200mAh"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/atk-blazing-sky-f1-v2-extreme-2-0/",
+        "productId": 14558,
+        "originalPrice": 14500.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/09/1500_649110c8-f4d8-4f98-96d9-4327b7bc9a84.webp",
+          "https://pcmodnepal.com/wp-content/uploads/2026/09/1500_2bf9f01e-4331-4c66-9178-20ca5bf1e0fd.webp"
+        ]
+      }
+    },
+    {
+      "id": 36,
+      "title": "Havit STARBLAZE-3",
+      "brand": "Havit",
+      "price": 63.77,
+      "currency": "USD",
+      "category": "Mouse",
+      "description": "A nine-button tri-mode mouse combining a PAW3395 optical sensor, a 700mAh rechargeable battery, and wired or wireless connections.",
+      "image": "/imgs/catalog/product-36-1.webp",
+      "images": [
+        "/imgs/catalog/product-36-1.webp",
+        "/imgs/catalog/product-36-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Sensor",
+          "value": "PixArt PAW3395"
+        },
+        {
+          "label": "Sensitivity",
+          "value": "Up to 26,000 DPI"
+        },
+        {
+          "label": "Connectivity",
+          "value": "USB-C, 2.4GHz, Bluetooth"
+        },
+        {
+          "label": "Buttons",
+          "value": "9"
+        },
+        {
+          "label": "Weight",
+          "value": "99g"
+        },
+        {
+          "label": "Battery",
+          "value": "700mAh"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/havit-starblaze-3-mouse/",
+        "productId": 15379,
+        "originalPrice": 9500.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/11/download-70.webp",
+          "https://pcmodnepal.com/wp-content/uploads/2026/11/download-75.webp"
+        ]
+      }
+    },
+    {
+      "id": 37,
+      "title": "AJAZZ AC100MAX",
+      "brand": "AJAZZ",
+      "price": 110.76,
+      "currency": "USD",
+      "category": "Keyboards",
+      "description": "A 100-key keyboard with a CNC aluminium body, gasket mounting, a display screen, and hot-swappable switch support for a customizable desk setup.",
+      "image": "/imgs/catalog/product-37-1.webp",
+      "images": [
+        "/imgs/catalog/product-37-1.webp",
+        "/imgs/catalog/product-37-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Layout",
+          "value": "98%, 100 keys"
+        },
+        {
+          "label": "Case",
+          "value": "CNC aluminium"
+        },
+        {
+          "label": "Mount",
+          "value": "Gasket"
+        },
+        {
+          "label": "Plate",
+          "value": "FR4"
+        },
+        {
+          "label": "Connectivity",
+          "value": "USB-C, Bluetooth, 2.4GHz"
+        },
+        {
+          "label": "Keycaps",
+          "value": "Double-shot PBT"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/ajazz-ac100max/",
+        "productId": 11704,
+        "originalPrice": 16500.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/03/ajazzac100keyboard.webp",
+          "https://pcmodnepal.com/wp-content/uploads/2026/03/Ajazz_AC100_Aluminum_Wireless_Mechanical_Keyboard_2.webp"
+        ]
+      }
+    },
+    {
+      "id": 38,
+      "title": "HAVIT KB922L",
+      "brand": "HAVIT",
+      "price": 44.64,
+      "currency": "USD",
+      "category": "Keyboards",
+      "description": "A compact wired mechanical keyboard with 68 keys, PBT keycaps, RGB backlighting, and full N-key rollover.",
+      "image": "/imgs/catalog/product-38-1.webp",
+      "images": [
+        "/imgs/catalog/product-38-1.webp",
+        "/imgs/catalog/product-38-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Layout",
+          "value": "68-key compact"
+        },
+        {
+          "label": "Switches",
+          "value": "Mechanical"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Wired USB"
+        },
+        {
+          "label": "Keycaps",
+          "value": "PBT"
+        },
+        {
+          "label": "Lighting",
+          "value": "RGB, 17 modes"
+        },
+        {
+          "label": "Cable length",
+          "value": "1.6m"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/havit-kb922l-mechanical-keyboard/",
+        "productId": 15406,
+        "originalPrice": 6650.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/11/havit-contour-rgb-backlit-mechanical-keyboard-kb922lhavit-business-8365379_1024x1024_crop_center.webp",
+          "https://pcmodnepal.com/wp-content/uploads/2026/11/havit-contour-rgb-backlit-mechanical-keyboard-kb922lhavit-business-5127281_1024x1024_crop_center.webp"
+        ]
+      }
+    },
+    {
+      "id": 39,
+      "title": "Dareu EK104 Dream Switch",
+      "brand": "Dareu",
+      "price": 30.21,
+      "currency": "USD",
+      "category": "Keyboards",
+      "description": "A full-size wired mechanical keyboard with Dream switches, PBT keycaps, RGB lighting, and N-key rollover for typing and gaming.",
+      "image": "/imgs/catalog/product-39-1.webp",
+      "images": [
+        "/imgs/catalog/product-39-1.webp",
+        "/imgs/catalog/product-39-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Layout",
+          "value": "104-key full-size"
+        },
+        {
+          "label": "Switches",
+          "value": "Dareu Dream"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Wired USB"
+        },
+        {
+          "label": "Keycaps",
+          "value": "Double-shot PBT"
+        },
+        {
+          "label": "Lighting",
+          "value": "RGB"
+        },
+        {
+          "label": "Key rollover",
+          "value": "N-key rollover"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/dareu-ek104-dream-switch/",
+        "productId": 8504,
+        "originalPrice": 4500.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/01/1_63d1f288ba0b4b70bf3a24101b14f0a3_master-1.png",
+          "https://pcmodnepal.com/wp-content/uploads/2026/01/ek10400002_b12eb201021d4353a89ff_b05978e14787489c99fb9ed422b74a7b_master-1.png"
+        ]
+      }
+    },
+    {
+      "id": 40,
+      "title": "AULA S75 Pro Star Vector",
+      "brand": "AULA",
+      "price": 57.06,
+      "currency": "USD",
+      "category": "Keyboards",
+      "description": "A 75% mechanical keyboard with Star Vector switches, wireless connectivity, RGB lighting, and a 4000mAh rechargeable battery.",
+      "image": "/imgs/catalog/product-40-1.webp",
+      "images": [
+        "/imgs/catalog/product-40-1.webp",
+        "/imgs/catalog/product-40-2.webp"
+      ],
+      "specifications": [
+        {
+          "label": "Layout",
+          "value": "75% compact"
+        },
+        {
+          "label": "Switches",
+          "value": "Star Vector mechanical"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Wireless"
+        },
+        {
+          "label": "Lighting",
+          "value": "RGB"
+        },
+        {
+          "label": "Battery",
+          "value": "4000mAh"
+        }
+      ],
+      "source": {
+        "name": "PC MOD NEPAL",
+        "url": "https://pcmodnepal.com/product/aula-s75-pro-star-vector-switch/",
+        "productId": 11264,
+        "originalPrice": 8500.0,
+        "originalCurrency": "NPR",
+        "checkedAt": "2026-12-06T09:12:08.176678+00:00",
+        "imageUrls": [
+          "https://pcmodnepal.com/wp-content/uploads/2026/02/1-250H51H514926-1.png",
+          "https://pcmodnepal.com/wp-content/uploads/2026/02/8132xNvFIZL._AC_SL1500_-1.png"
+        ]
+      }
+    }
+  ]
+}
